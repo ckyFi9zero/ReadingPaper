@@ -105,3 +105,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 ## 2026-11-27 领域内专题回看
 
 新增 [Beyond the Snowflakes 独立专题](revisits/beyondsnowflakes-weather-bins-20261127.html)：区分同箱输入对照与跨箱样本构成、解释等目标数不等于等难度；复核 arXiv v1 的 Fig. 4 和 Table III，摘录必要原表局部且标明来源。武器库在既有混杂诊断卡追加条件比较边界和专题锚点，不新增论文或改变既有初读。
+
+
+## 2026-11-30 PhysBeam 领域内初读
+
+新增 [PhysBeam 初读](papers/physbeam-2026/first-pass.html)。核对 BMVC 正文与补充，区分合成雪训练和真实 CADC+ 雪天测试，保留检测器与 IoU 条件下的反例。武器库仅登记待整理，不新增机制卡。

@@ -16,3 +16,7 @@ papers:
     status: pending
     registered_at: '2026-11-28'
     reason: 初读已核对 Figs. 12/17 和分类结果；待由公开数据记录核清 Fig. 17 散点与 11 个片段的统计粒度，以及按天气重训或共享权重的比较口径，再决定如何并入既有混杂评测卡。暂不增加天气因果证据或机制卡。
+  - paper: physbeam-2026
+    status: pending
+    registered_at: '2026-11-30'
+    reason: 原文已初读，待按同束回波、场景重建与真实雪检测协议对齐既有雪模拟证据；保留检测器与 IoU 条件下的反例，不新增机制或去雪结论。
