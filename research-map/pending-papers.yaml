@@ -20,3 +20,8 @@ papers:
     status: pending
     registered_at: '2026-11-30'
     reason: 原文已初读，待按同束回波、场景重建与真实雪检测协议对齐既有雪模拟证据；保留检测器与 IoU 条件下的反例，不新增机制或去雪结论。
+
+  - paper: roadview-2026
+    status: pending
+    registered_at: '2026-12-03'
+    reason: 已区分 Fig. 5 定性示例、§II-B 下游汇述和 Fig. 15 路侧分组设置；去噪归纳待回查下游原实验，路侧 Recall 尚缺同协议异设备独立对照。不新增机制卡、不提升核验等级。

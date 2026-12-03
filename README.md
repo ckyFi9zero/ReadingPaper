@@ -110,3 +110,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 ## 2026-11-30 PhysBeam 领域内初读
 
 新增 [PhysBeam 初读](papers/physbeam-2026/first-pass.html)。核对 BMVC 正文与补充，区分合成雪训练和真实 CADC+ 雪天测试，保留检测器与 IoU 条件下的反例。武器库仅登记待整理，不新增机制卡。
+
+
+## 2026-12-03 ROADVIEW 初读补发
+
+新增 [ROADVIEW 初读](papers/roadview-2026/first-pass.html)，原文为 11 月 11 日 arXiv v1。核对 PDF Fig. 5、15 并嵌入作者图版；区分去噪定性示例、下游指标汇述、晴天里程计参考与路侧设备分组。Challenge–Insight 仅增待核验登记，不新增机制卡。
