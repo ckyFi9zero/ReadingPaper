@@ -220,7 +220,7 @@ nodes:
   parent: pipeline-statistical
 - id: module-sdor-2026
   kind: module
-  name: SDOR · 扇区密度半径、边界补偿与并行
+  name: SDOR · 扇区密度半径、全局邻域与并行
   novelty_class: 3
   confidence: provisional
   first_work_status: not-assessed

@@ -184,7 +184,7 @@ challenges:
           original_pdf_review_status: source-checked
 
       engineering_tricks:
-        text: SDOR 的 blending 抑制纯局部密度导致的极端半径；boundary band 补偿扇区邻居截断。PMDF 在拟合前做 target
+        text: SDOR 的 blending 抑制纯局部密度导致的极端半径；整帧全局 KD-tree 避免跨扇区邻点被截断；±5° boundary band 只用于评估。PMDF 在拟合前做 target
           recovery。它们是已记录的实现措施，各补丁的独立必要性不能由整体表格推出。
           DTF将分数变成软置信并传给地面拟合和聚类；正文k=16但Table4网格搜索最优30，不能静默选择一个作复现默认值。
           RPS先对不同N的帧视觉比较去噪结果选b，再对(N,b)最小二乘拟合a₀/a₁/a₂；不是从Fig.4曲线直接拟合半径。
@@ -6082,7 +6082,8 @@ challenges:
     techniques:
     - CPU 并行
     - 扇区
-    - boundary band
+    - 全局 KD-tree
+    - 边界带评估
     - 线程开销
     - blending
     principle:
@@ -6123,7 +6124,7 @@ challenges:
           basis: existing-note
           original_pdf_review_status: source-checked
       engineering_tricks:
-        text: boundary band 补偿跨扇区邻点；blending 限制极端局部半径。边界补偿处理空间截断，线程数处理执行调度，两者不能混为一个增益。
+        text: 整帧全局 KD-tree 避免跨扇区邻点被截断；±5° boundary band 是评估分组，非算法补丁。blending 调节局部密度对半径的影响，线程数处理执行调度。
         basis: note-summary
         status: source-checked
         evidence:
@@ -6188,8 +6189,17 @@ challenges:
         status: source-checked
         basis: existing-note
         original_pdf_review_status: source-checked
+    - paper: sdor-2026
+      location: PDF pp. 5–6 与 11、17；全局 KD-tree、Table 6 与软重叠未来工作
+      evidence:
+      - paper: sdor-2026
+        revisit: sdor-boundary-20261206
+        anchor: boundary
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
     open_questions:
-      text: 各硬件/分区粒度上的最佳线程与边界带设置，以及 blending 和 boundary band 的独立必要性，不由总体加速结果保证。
+      text: 各硬件/分区粒度的最佳线程、全局索引或软重叠设计的独立收益，不能由总体加速或边缘/内部的指标差推出。
       basis: not-assessed
       status: unverified
       evidence: []

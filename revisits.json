@@ -344,6 +344,42 @@
         "reviewedAt": "2026-11-27",
         "scope": "Chromium 1440/390 CSS px，实际查看正文及 Table III；窄屏原尺寸可横滚，Esc 可关闭"
       }
+    },
+    {
+      "id": "sdor-boundary-20261206",
+      "paper": "sdor-2026",
+      "date": "2026-12-06",
+      "title": "SDOR 的边界带，是算法补丁还是评估分组？",
+      "file": "revisits/sdor-boundary-20261206.html",
+      "anchor": "part0",
+      "sourceScope": "Scientific Reports 版 19 页；重点重核 PDF pp.3–7、11、17 及 Algorithm 1、Table 6，区分全局 KD-tree、边界评估分组和未来工作。未读源代码或复现。",
+      "graphics": [
+        {
+          "figureId": "sdor-boundary-20261206-table6",
+          "label": "Table 6",
+          "pdfPage": 11,
+          "sourceUrl": "https://www.nature.com/articles/s41598-026-38674-6.pdf#page=11",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            153,
+            131,
+            449,
+            194
+          ],
+          "renderScale": 3
+        }
+      ],
+      "rightsReview": {
+        "basis": "原文标注 CC BY-NC-ND 4.0。完整原表及表注以未修改矩形摘录呈现，仅为相邻分析；保留作者、来源、许可证及裁剪身份，无整页或完整 PDF。",
+        "reviewedAt": "2026-12-06"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-06",
+        "scope": "Chromium 实际渲染 1440/390 CSS px，原表清晰加载、原尺寸弹窗可滚动、Esc 可关闭；非手机真机。"
+      }
     }
   ]
 }

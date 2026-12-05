@@ -42,7 +42,7 @@ pipeline:
     original_pdf_review_status: source-checked
 modules:
 - id: module-sdor-2026
-  name: 扇区密度半径、边界补偿与并行
+  name: 扇区密度半径、全局邻域与并行
   role: core-module
   motivation: 处理局部密度差异并降低分区边缘邻点缺失
   evidence:
@@ -77,7 +77,7 @@ source_excerpt:
   method: 五、Method：只看宏观逻辑 做了什么： 输入单帧 LiDAR 点云。 为什么： 目标是在恶劣天气下过滤噪声并保留结构。 （Methods；PDF p. 2） 做了什么： 按方位角和高度划分
     NH×NV 个 3D 扇区。 为什么： 局部分区用于显式处理空间密度不均，并形成可独立执行的任务。 （Methods ‘Spatial division of point cloud’；Fig.
     1；PDF pp. 2–4） 做了什么： 在各扇区统计局部密度，并让搜索半径同时随距离和 density adjustment factor 改变。 为什么： 仅随距离变化不足以补偿区域密度差异；blending
-    用于抑制极端半径。 （Methods；Eqs. (8)–(15)；PDF pp. 4–5） 做了什么： 各扇区并行计数邻居，并设置 boundary band 补偿跨扇区邻居。 为什么： 并行用于降低运行时间；边界带用于缓解扇区边缘邻居缺失。
+    用于抑制极端半径。 （Methods；Eqs. (8)–(15)；PDF pp. 4–5） 做了什么： 各扇区并行对整帧全局 KD-tree 计数。 为什么： 并行用于降低运行时间；整帧索引避免查询忽略跨扇区邻居；边界带只是评估分组。
     （Methods ‘Parallel processing’ 与 boundary analysis；PDF pp. 5, 11） 做了什么： 合并各扇区保留点，输出去噪点云。 为什么： 恢复统一点云供下游感知使用。
     （Methods；Fig. 1；PDF pp. 3–4） 原图裁剪：Fig. 1，PDF p. 4。点云分区、分区内独立去噪与结果合并的 SDOR 工作流；点击查看原尺寸。 概括 核心变化是把全局或仅距离相关的邻域过滤改为‘空间分区
     + 扇区密度/距离联合自适应半径 + 并行执行’。 （Introduction 末段；Methods；Fig. 1；PDF pp. 2–5）
@@ -121,7 +121,7 @@ analysis:
       original_pdf_review_status: source-checked
   contributions:
   - id: contribution-main
-    name: 扇区密度半径、边界补偿与并行
+    name: 扇区密度半径、全局邻域与并行
     module_ids:
     - module-sdor-2026
     motivation:
@@ -147,7 +147,7 @@ analysis:
         basis: existing-note
         original_pdf_review_status: source-checked
     mechanism:
-      text: 按方位角和高度分扇区，以局部密度及距离调整半径，加入 blending 与 boundary band 后并行过滤。
+      text: 按方位角和高度分扇区，以局部密度及距离调整半径，用 blending 调节半径、保留整帧全局 KD-tree 并按扇区并行查询；boundary band 只用于评估。
       basis: analyst-inference
       status: inferred
       evidence:
