@@ -380,6 +380,42 @@
         "reviewedAt": "2026-12-06",
         "scope": "Chromium 实际渲染 1440/390 CSS px，原表清晰加载、原尺寸弹窗可滚动、Esc 可关闭；非手机真机。"
       }
+    },
+    {
+      "id": "beyondsnowflakes-error-denominator-20261207",
+      "paper": "beyondsnowflakes-2026",
+      "date": "2026-12-07",
+      "title": "雪天检测：TP 色块变高，就等于召回提高吗？",
+      "file": "revisits/beyondsnowflakes-error-denominator-20261207.html",
+      "anchor": "part0",
+      "sourceScope": "arXiv v1 八页；重点重核 §III-E、§IV-B、Figs. 5–6，区分归一化错误构成、PR 及对象级 TP/FN。未运行检测器。",
+      "graphics": [
+        {
+          "figureId": "beyondsnowflakes-error-denominator-20261207-fig5",
+          "label": "Figure 5",
+          "pdfPage": 5,
+          "sourceUrl": "https://arxiv.org/pdf/2610.13891v1#page=5",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            48,
+            365,
+            299,
+            517
+          ],
+          "renderScale": 4
+        }
+      ],
+      "rightsReview": {
+        "basis": "arXiv 非独占分发许可；只在分析旁摘引 Figure 5 与原图注，保留完整图例坐标、署名与定位，不转载整页或全文。",
+        "reviewedAt": "2026-12-07"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-07",
+        "scope": "Chromium 实际渲染 1440/390 CSS px，核对图件加载、目录锚点、窄屏原尺度横滚及 Esc 关闭。"
+      }
     }
   ]
 }

@@ -5116,9 +5116,17 @@ challenges:
           则以 50:50 划分并在去雪训练数据上微调，传感器也不同，因此不是只改变一个因素的跨数据集控制实验。RF/SHAP 解释元特征对 TP/FN
           的预测，不是原检测器内部权重或物理因果干预。三种积雪机制在 IV-E 作为假设提出；后续受控研究 [52] 仅被本文引用，本轮未独立核验该研究。滤波参数、RF
           完整搜索空间、速度/计算成本和具体临界雪密度未在已读正文明确报告。
+          Sec.IV-B / Fig.5（p.5）：TP/FN/FP 归一化堆叠比例不等于只以真实目标为分母的 Recall；
+          PR 曲线与固定工作点也不能互相代算。原图未提供可重算各箱的原始计数。
         basis: note-summary
         status: source-checked
         evidence:
+        - paper: beyondsnowflakes-2026
+          revisit: beyondsnowflakes-error-denominator-20261207
+          anchor: fig-analysis
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
         - paper: beyondsnowflakes-2026
           stage: first-pass
           anchor: section-08
