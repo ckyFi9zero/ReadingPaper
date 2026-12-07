@@ -121,3 +121,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 新增独立回看「SDOR 的边界带，是算法补丁还是评估分组？」及目录入口。按出版社原文更正武器库既有说明：全局 KD-tree 保留跨扇区邻域查询，±5° 是分组评价，软重叠分区是未来工作。保留旧阅读页、论文目录及部署设置。
 
 - 2026-12-07：新增《Beyond the Snowflakes》[错误比例专题回看](revisits/beyondsnowflakes-error-denominator-20261207.html)，并给武器库的天气混杂诊断补上错误构成与召回的分母边界。
+
+
+## 2026-12-08 UC-SLAM 初读
+
+新增 [UC-SLAM 初读](papers/uc-slam-2026/first-pass.html)。区分优先保留、局部法向与雷达质量权重，核对 Table III 与正文雨天数字冲突。Challenge–Insight 仅登记待核验：缺独立保点消融，不能从整体位姿归因。

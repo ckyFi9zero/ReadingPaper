@@ -25,3 +25,8 @@ papers:
     status: pending
     registered_at: '2026-12-03'
     reason: 已区分 Fig. 5 定性示例、§II-B 下游汇述和 Fig. 15 路侧分组设置；去噪归纳待回查下游原实验，路侧 Recall 尚缺同协议异设备独立对照。不新增机制卡、不提升核验等级。
+
+  - paper: uc-slam-2026
+    status: pending
+    registered_at: '2026-12-08'
+    reason: §III-A 提供静态雷达优先保点及帧级回退机制；Table III 与正文 H-BS-R-D 值有冲突，14 条明细和单模块对照不足，不能以整体 ATE 或雨景定性图估计 USP 保真收益。
