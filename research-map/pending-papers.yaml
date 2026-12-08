@@ -30,3 +30,8 @@ papers:
     status: pending
     registered_at: '2026-12-08'
     reason: §III-A 提供静态雷达优先保点及帧级回退机制；Table III 与正文 H-BS-R-D 值有冲突，14 条明细和单模块对照不足，不能以整体 ATE 或雨景定性图估计 USP 保真收益。
+
+  - paper: read-driving-vlm-2026
+    status: pending
+    registered_at: '2026-12-09'
+    reason: 附录 D.2 的 Fig. 18–19 分别验证了逐步退化的任务表现与同输入参考读取器的空闲误判；模拟回波与地面重估未独立控制，尚不能给两者分配因果贡献或推及逐点去噪。与既有下游评测卡的跨来源条件仍待对齐，不新增机制卡。

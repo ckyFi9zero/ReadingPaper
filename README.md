@@ -126,3 +126,7 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 ## 2026-12-08 UC-SLAM 初读
 
 新增 [UC-SLAM 初读](papers/uc-slam-2026/first-pass.html)。区分优先保留、局部法向与雷达质量权重，核对 Table III 与正文雨天数字冲突。Challenge–Insight 仅登记待核验：缺独立保点消融，不能从整体位姿归因。
+
+### 2026-12-09 · Used Is Not READ
+
+新增 [模拟雾下的 LiDAR 占用读出初读](papers/read-driving-vlm-2026/first-pass.html)（arXiv v1，领域内下游评测）。Challenge–Insight 仅登记参考读出与地面重估的证据边界，暂不新增机制卡。
