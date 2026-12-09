@@ -130,3 +130,7 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 ### 2026-12-09 · Used Is Not READ
 
 新增 [模拟雾下的 LiDAR 占用读出初读](papers/read-driving-vlm-2026/first-pass.html)（arXiv v1，领域内下游评测）。Challenge–Insight 仅登记参考读出与地面重估的证据边界，暂不新增机制卡。
+
+## 2026-12-10 Snowy Scenes 领域内初读
+
+新增 [Snowy Scenes 初读](papers/snowy-scenes-2026/first-pass.html)（IEEE RA-L 正式版），区分采集与标注规模、逐点雪粒指标、中心距离 Car AP 和联合训练。Challenge–Insight 登记分辨率与下游对照证据边界，未新增机制卡。

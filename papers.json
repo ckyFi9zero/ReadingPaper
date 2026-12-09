@@ -2159,5 +2159,90 @@
       "scope": "实际 Chromium 1440px／390px 响应式浏览，核对目录、三图、原尺寸链接；非真机。"
     }
   }
+},
+{
+  "slug": "snowy-scenes-2026",
+  "category": "in-field",
+  "name": "Snowy Scenes",
+  "title": "Snowy Scenes: A Multimodal Multitask Dataset Toward Snow-Tonomous Vehicles",
+  "authors": [
+    "Thien-Thu Ngo 等"
+  ],
+  "venue": "IEEE RA-L",
+  "year": 2026,
+  "readDate": "2026-12-10",
+  "doi": "10.1109/LRA.2026.3717187",
+  "url": "https://doi.org/10.1109/LRA.2026.3717187",
+  "tags": [
+    "真实降雪",
+    "LiDAR",
+    "数据集",
+    "点云去雪",
+    "3D检测",
+    "多任务评测"
+  ],
+  "summary": "真实冬季道路的 128 线 LiDAR、RGB 和热红外数据；5,027 帧提供雪粒、语义及 3D 框标签，分别评测去雪、分割与检测。",
+  "stages": {
+    "first-pass": "first-pass.html"
+  },
+  "reviews": {
+    "first-pass": {
+      "status": "source-checked",
+      "noteStatus": "organized",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        "正式版 8 页，§I–V、Figs. 1–6、Tables I–VI；重点核对 Fig. 1、Tables IV、VI。"
+      ]
+    }
+  },
+  "readingQuality": {
+    "version": 1,
+    "classification": {
+      "confirmedCategory": "in-field",
+      "rationale": "真实雪天 128 线 LiDAR 数据包含逐点雪粒标注并直接评测去雪；语义分割和检测同属恶劣天气感知，不是新去雪网络。",
+      "source": "§III-D/F、§IV-A–D，Fig. 1、Tables IV–VI。",
+      "reviewedAt": "2026-12-10"
+    },
+    "graphics": {
+      "status": "included",
+      "items": [
+        {
+          "figureId": "fig-1",
+          "kind": "paper-figure-crop",
+          "label": "Figure 1",
+          "pdfPage": 2,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=2",
+          "analysisId": "analysis-fig-1"
+        },
+        {
+          "figureId": "table-4",
+          "kind": "paper-figure-crop",
+          "label": "Table IV",
+          "pdfPage": 6,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=6",
+          "analysisId": "analysis-table-4"
+        },
+        {
+          "figureId": "table-6",
+          "kind": "paper-figure-crop",
+          "label": "Table VI",
+          "pdfPage": 7,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=7",
+          "analysisId": "analysis-table-6"
+        }
+      ]
+    },
+    "rightsReview": {
+      "basis": "正式版首页声明 CC BY 4.0；仅保留分析直接对应的 Fig. 1 与 Tables IV、VI 局部，逐图给作者、出处、页码和裁剪说明；未发布原始数据或完整论文。",
+      "reviewedAt": "2026-12-10"
+    },
+    "visualReview": {
+      "desktop": true,
+      "mobile": true,
+      "zoom": true,
+      "reviewedAt": "2026-12-10",
+      "scope": "实际 Chromium 1440px/390px，核对图注、目录、三图加载及打开原尺寸；非手机真机。"
+    }
+  }
 }
 ]
