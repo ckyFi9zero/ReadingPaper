@@ -40,3 +40,8 @@ papers:
     status: pending
     registered_at: '2026-12-10'
     reason: 已核对 Table IV 逐点去雪与 Table VI 分割检测联合训练；没有只变雷达线数、或固定检测器同帧去雪前后的独立对照。待对齐既有分辨率及下游评测卡与相近基准的数据关系，不新增机制卡。
+
+  - paper: lidar-de-snow-score-2025
+    status: pending
+    registered_at: '2026-12-11'
+    reason: 已核对 WADS 的 PCQA 与下游语义分割；权重变体只在当前数据与任务下比较。与既有固定检测器和点级去雪评测的证据须分开，暂不新增机制卡。

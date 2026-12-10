@@ -2244,5 +2244,89 @@
       "scope": "实际 Chromium 1440px/390px，核对图注、目录、三图加载及打开原尺寸；非手机真机。"
     }
   }
+},
+{
+  "slug": "lidar-de-snow-score-2025",
+  "category": "in-field",
+  "name": "LiDAR De-Snow Score (DSS)",
+  "title": "LiDAR De-Snow Score (DSS): combining quality and perception metrics for optimised de-noising",
+  "authors": [
+    "Valentina Donzella 等"
+  ],
+  "venue": "IEEE Sensors Journal",
+  "year": 2025,
+  "readDate": "2026-12-11",
+  "doi": "10.1109/JSEN.2025.3570478",
+  "url": "https://doi.org/10.1109/JSEN.2025.3570478",
+  "tags": [
+    "LiDAR",
+    "WADS",
+    "点云去雪",
+    "语义分割",
+    "评测"
+  ],
+  "summary": "把 WADS 去雪后的几何保真与下游语义分割合成 DSS；同一个分割器下，只改变评价权重就可能让不同去雪方法排第一。",
+  "stages": {
+    "first-pass": "first-pass.html"
+  },
+  "reviews": {
+    "first-pass": {
+      "status": "source-checked",
+      "noteStatus": "organized",
+      "checkedAt": "2026-12-11",
+      "evidence": [
+        "Warwick 作者接受稿 §I–VII、Figs. 1–5、Tables I–VI；重点核对 Fig. 2、Fig. 3、Table VI。"
+      ]
+    }
+  },
+  "readingQuality": {
+    "version": 1,
+    "classification": {
+      "confirmedCategory": "in-field",
+      "rationale": "直接研究真实雪天 LiDAR 去噪的几何保真和语义分割表现，不提出新的去噪网络。",
+      "source": "§III–VI、Fig. 2、Table VI。",
+      "reviewedAt": "2026-12-11"
+    },
+    "graphics": {
+      "status": "included",
+      "items": [
+        {
+          "figureId": "fig-2",
+          "kind": "paper-figure-crop",
+          "label": "Figure 2",
+          "pdfPage": 6,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=6",
+          "analysisId": "analysis-fig-2"
+        },
+        {
+          "figureId": "fig-3",
+          "kind": "paper-figure-crop",
+          "label": "Figure 3",
+          "pdfPage": 7,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=7",
+          "analysisId": "analysis-fig-3"
+        },
+        {
+          "figureId": "table-6",
+          "kind": "paper-figure-crop",
+          "label": "Table VI",
+          "pdfPage": 9,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=9",
+          "analysisId": "analysis-table-6"
+        }
+      ]
+    },
+    "rightsReview": {
+      "basis": "Warwick 存档作者接受稿明示 CC BY 4.0；仅裁剪直接支持本页的 Fig. 2、Fig. 3、Table VI，逐图注明作者、图号、页码与来源。",
+      "reviewedAt": "2026-12-11"
+    },
+    "visualReview": {
+      "desktop": true,
+      "mobile": true,
+      "zoom": true,
+      "reviewedAt": "2026-12-11",
+      "scope": "Chromium 桌面 1440px 与窄屏 390px；验证章节导航、三图加载、放大及无横向溢出。准备部署后重验。"
+    }
+  }
 }
 ]
