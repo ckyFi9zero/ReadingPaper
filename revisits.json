@@ -416,6 +416,49 @@
         "reviewedAt": "2026-12-07",
         "scope": "Chromium 实际渲染 1440/390 CSS px，核对图件加载、目录锚点、窄屏原尺度横滚及 Esc 关闭。"
       }
+    },
+    {
+      "id": "snowy-scenes-scene-split-20261212",
+      "paper": "snowy-scenes-2026",
+      "date": "2026-12-12",
+      "title": "Snowy Scenes 的场景留出，等于测试从没见过的路线吗？",
+      "file": "revisits/snowy-scenes-scene-split-20261212.html",
+      "anchor": "part0",
+      "sourceScope": "IEEE RA-L 正式版 8 页；重点核对 PDF pp.4–7、§III-D/F、§IV/IV-B、Figure 3、Table IV 与作者固定版本 README。未获取逐帧归档或复现实验。",
+      "graphics": [
+        {
+          "figureId": "snowy-scenes-scene-split-20261212-fig3",
+          "label": "Figure 3",
+          "pdfPage": 4,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=4",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            41,
+            65,
+            294,
+            291
+          ],
+          "renderScale": 3
+        },
+        {
+          "figureId": "snowy-scenes-scene-split-20261212-table4",
+          "label": "Table IV",
+          "pdfPage": 6,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=6",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "IEEE RA-L 正式版 CC BY 4.0；仅用 Figure 3 与 Table IV 局部，保留图注、署名、来源和裁剪说明，不转载整页或全文。",
+        "reviewedAt": "2026-12-12"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-12",
+        "scope": "Chromium 1440px 与 390px 核对章节、原图加载、按键放大和原尺寸可滚动，非真机。"
+      }
     }
   ]
 }
