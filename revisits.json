@@ -459,6 +459,35 @@
         "reviewedAt": "2026-12-12",
         "scope": "Chromium 1440px 与 390px 核对章节、原图加载、按键放大和原尺寸可滚动，非真机。"
       }
+    },
+    {
+      "id": "dss-distance-counts-20261213",
+      "paper": "lidar-de-snow-score-2025",
+      "date": "2026-12-13",
+      "title": "DSS 的雪点数量曲线，能看出哪个距离段漏删最多吗？",
+      "file": "revisits/dss-distance-counts-20261213.html",
+      "anchor": "part0",
+      "sourceScope": "复核 Warwick 10 页作者录用稿 §III-A、§IV-A、§V-B、Figure 5（PDF 页序 8）及 Table IV（PDF 页序 7）；计数与混淆矩阵关系为阅读者分析，未运行实验。",
+      "graphics": [
+        {
+          "figureId": "dss-distance-counts-20261213-fig5",
+          "label": "Figure 5",
+          "pdfPage": 8,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=8",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "Warwick 作者录用稿公开许可 CC BY 4.0；仅摘录 Figure 5 图表局部，署名并链接原图、图注及许可，不公开整页或完整 PDF。",
+        "reviewedAt": "2026-12-13"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-13",
+        "scope": "Chromium 1440px 桌面与 390px 手机视口实际验收，图表原尺寸与移动端局部滚动；非真机。"
+      }
     }
   ]
 }
