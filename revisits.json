@@ -488,6 +488,35 @@
         "reviewedAt": "2026-12-13",
         "scope": "Chromium 1440px 桌面与 390px 手机视口实际验收，图表原尺寸与移动端局部滚动；非真机。"
       }
+    },
+    {
+      "id": "snowy-scenes-joint-training-20261214",
+      "paper": "snowy-scenes-2026",
+      "date": "2026-12-14",
+      "title": "Snowy Scenes：联合训练让 Car AP 上升，等于去雪让检测更好吗？",
+      "file": "revisits/snowy-scenes-joint-training-20261214.html",
+      "anchor": "part0",
+      "sourceScope": "核对 IEEE RA-L 正式版 §IV-B/C/D、Tables IV/VI（PDF 页序 6–7）；联合训练和固定检测器试验分开，未复现或核对补充逐类别实验。",
+      "graphics": [
+        {
+          "figureId": "snowy-scenes-joint-training-20261214-table6",
+          "label": "Table VI",
+          "pdfPage": 7,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=7",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "IEEE RA-L 正式版 CC BY 4.0，仅复用已核对的 Table VI 原表局部，附署名、裁剪身份、许可及出处，不转载全文。",
+        "reviewedAt": "2026-12-14"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-14",
+        "scope": "Chromium 1440px / 390px 真实渲染、原表加载、放大、局部滚动和关闭；非真机。"
+      }
     }
   ]
 }

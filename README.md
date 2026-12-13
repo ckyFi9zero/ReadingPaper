@@ -31,6 +31,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 
 ## 更新记录
 
+- **2026-12-14 · Snowy Scenes 独立专题回看**：核对[联合训练与固定检测器去雪对照的区别](revisits/snowy-scenes-joint-training-20261214.html)，复用 Table VI 原表局部；原初读与 Challenge–Insight 使用卡不变。
+
 - **2026-12-13 · DSS 独立专题回看**：复核 [Figure 5 的距离分箱和雪点计数](revisits/dss-distance-counts-20261213.html)，区分逐段数量、逐点重合与漏删率；附 CC BY 4.0 原图局部，未改原初读和 Challenge–Insight 使用卡。
 
 - **2026-11-28 · HeightFusion++ 领域内初读**：核读 Scientific Data 的 33 页在线录用稿，新增 [独立初读](papers/heightfusion-plus-plus-2026/first-pass.html)和两个未裁改原图。区分真实路侧雨雾退化、异构 LiDAR 对比与时序后处理反例；不把低强度代理当逐点标签。Challenge–Insight 只记录材料缺口待核，不增卡、不修改旧论文。
