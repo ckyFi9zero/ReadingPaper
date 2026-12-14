@@ -517,6 +517,35 @@
         "reviewedAt": "2026-12-14",
         "scope": "Chromium 1440px / 390px 真实渲染、原表加载、放大、局部滚动和关闭；非真机。"
       }
+    },
+    {
+      "id": "snowy-scenes-thermal-ablation-20261215",
+      "paper": "snowy-scenes-2026",
+      "date": "2026-12-15",
+      "title": "Snowy Scenes：加上热像，车辆检测一定更好吗？",
+      "file": "revisits/snowy-scenes-thermal-ablation-20261215.html",
+      "anchor": "part0",
+      "sourceScope": "IEEE RA-L 正式版 §III-A、§IV-C 与 Table V（PDF 页序 7），分开 L、LC、LCT 的对照；未复现实验或外推天气子集。",
+      "graphics": [
+        {
+          "figureId": "snowy-scenes-thermal-ablation-20261215-table5",
+          "label": "Table V",
+          "pdfPage": 7,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=7",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "IEEE RA-L 正式版 CC BY 4.0，仅使用 Table V 原表裁剪，附署名、裁剪身份、许可及出处，不转载全文。",
+        "reviewedAt": "2026-12-15"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-15",
+        "scope": "Chromium 1440px / 390px 真实渲染、原表加载、放大、局部滚动和关闭；非真机。"
+      }
     }
   ]
 }
