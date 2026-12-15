@@ -31,6 +31,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 
 ## 更新记录
 
+- **2026-12-16 · DSS 独立专题回看**：复核 [Table VI 的权重敏感性](revisits/dss-weight-sensitivity-20261216.html)，区分点云质量和下游分割排名，内嵌获许可的原表局部；原初读与 Challenge–Insight 使用卡不变。
+
 - **2026-12-15 · Snowy Scenes 独立专题回看**：按 Table V 核对[热像相对 LiDAR＋RGB 的检测增量](revisits/snowy-scenes-thermal-ablation-20261215.html)，两个模型的 AP 变化方向不同；原初读与 Challenge–Insight 使用卡不变。
 - **2026-12-14 · Snowy Scenes 独立专题回看**：核对[联合训练与固定检测器去雪对照的区别](revisits/snowy-scenes-joint-training-20261214.html)，复用 Table VI 原表局部；原初读与 Challenge–Insight 使用卡不变。
 

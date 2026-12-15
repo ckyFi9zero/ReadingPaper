@@ -546,6 +546,35 @@
         "reviewedAt": "2026-12-15",
         "scope": "Chromium 1440px / 390px 真实渲染、原表加载、放大、局部滚动和关闭；非真机。"
       }
+    },
+    {
+      "id": "dss-weight-sensitivity-20261216",
+      "paper": "lidar-de-snow-score-2025",
+      "date": "2026-12-16",
+      "title": "DSS：改动下游权重，去雪方法的排名会变吗？",
+      "file": "revisits/dss-weight-sensitivity-20261216.html",
+      "anchor": "part0",
+      "sourceScope": "核对 IEEE Sensors Journal 作者录用稿 §III-C、§IV-C、§VI-B/C 与 Table VI（PDF 页序 9），区分点云质量与分割权重，未复跑。",
+      "graphics": [
+        {
+          "figureId": "dss-weight-sensitivity-20261216-table6",
+          "label": "Table VI",
+          "pdfPage": 9,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=9",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "Warwick 作者录用稿 CC BY 4.0，仅复用 Table VI 原表局部，附署名、许可和出处。",
+        "reviewedAt": "2026-12-16"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-16",
+        "scope": "Chromium 1440px / 390px 实际渲染、原表加载、放大、局部滚动与关闭；非真机。"
+      }
     }
   ]
 }
