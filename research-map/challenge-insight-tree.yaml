@@ -9166,6 +9166,141 @@ challenges:
       basis: existing-note
       original_pdf_review_status: source-checked
   insights:
+  - id: insight-eva-batch-metric-waypoints
+    name: 把多个可执行路点放进同一轮规划
+    techniques:
+    - 基座系米制量测
+    - 有序末端路点
+    - 局部反馈与中止
+    status: inferred
+    observable_failures:
+    - 逐动作反复调用 VLM 会累积延迟；从二维图像理解任务不能直接给出具有米制尺度的可执行位姿。
+    transfer_boundary: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+    source_papers:
+    - eva-2026
+    evidence:
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-05
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-07
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
+    principle:
+      text: 把一轮语义规划覆盖的动作从一个扩到多个，执行异常由本地控制器中止，再送回高层。
+      basis: analyst-inference
+      status: inferred
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-05
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    playbook:
+      use_when:
+        text: 动作可以表示为多个米制目标位姿，且反复调用模型是执行瓶颈。
+        basis: analyst-inference
+        status: inferred
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-03
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      mechanism:
+        text: 将 RGB-D 转成基座系三维量测，再用 VLM 一次给有序末端路点，由局部控制器反馈跟踪和中止。
+        basis: note-summary
+        status: source-checked
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-05
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      engineering_tricks:
+        text: 检查工作空间和可达性；若夹爪闭合失败、且后续动作依赖抓取，则中止并反馈，而不逐路点请求 VLM。
+        basis: note-summary
+        status: source-checked
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-05
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      assumptions_cost:
+        text: 需要深度与相机到机器人的几何关系。共成功子集虽更快，但 Table III 报告 VLM 累计请求反而更长。
+        basis: note-summary
+        status: source-checked
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-07
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      failure_boundary:
+        text: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+        basis: analyst-inference
+        status: inferred
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-08
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      reported_effect:
+        text: Fig.6(a)，固定 FoundationStereo 深度，Spatial、Goal 各 50 场：逐步→稀疏多路点成功率 69%→82%，平均调用 10.2→4.2，墙钟 338→188 秒。
+        basis: note-summary
+        status: source-checked
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-07
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+      evidence_scope:
+        text: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+        basis: analyst-inference
+        status: inferred
+        evidence:
+        - paper: eva-2026
+          stage: first-pass
+          anchor: section-08
+          status: source-checked
+          basis: existing-note
+          original_pdf_review_status: source-checked
+    source_locations:
+    - paper: eva-2026
+      location: §III/Fig.1 (p.2)，§IV-B/Tables II–III (p.3)，§IV-D/Fig.6(a) (p.5)
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-05
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-07
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    open_questions:
+      text: 未复现，未核天气迁移、新机械臂或几何误差下的失败边界。
+      basis: not-assessed
+      status: unverified
+      evidence: []
   - id: insight-measure-before-body-command
     name: 把慢决策拆成测量调用与全身命令
     techniques:

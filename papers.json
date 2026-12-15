@@ -2328,5 +2328,90 @@
       "scope": "Chromium 桌面 1440px 与窄屏 390px；验证章节导航、三图加载、放大及无横向溢出。准备部署后重验。"
     }
   }
+},
+{
+  "slug": "eva-2026",
+  "title": "EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation",
+  "year": 2026,
+  "venue": "arXiv v1（预印本）",
+  "category": "out-of-field",
+  "tags": [
+    "拓展阅读",
+    "机器人操作",
+    "RGB-D",
+    "VLM",
+    "稀疏规划"
+  ],
+  "name": "EVA",
+  "authors": [
+    "Ziyao Wang",
+    "Risuning Xu",
+    "Ziyun Dai",
+    "Guoheng Sun",
+    "Ang Li"
+  ],
+  "readDate": "2026-12-16",
+  "sourceUrl": "https://arxiv.org/abs/2612.09399",
+  "arxiv": "2612.09399",
+  "summary": "以任务相关米制三维几何衔接 VLM 多路点规划与反馈控制。",
+  "stages": {
+    "first-pass": "first-pass.html"
+  },
+  "readingQuality": {
+    "version": 1,
+    "classification": {
+      "confirmedCategory": "out-of-field",
+      "rationale": "桌面机械臂 VLM/RGB-D 操作规划；无恶劣天气或 LiDAR 感知实验，按机器人拓展阅读收录。",
+      "source": "原文 §§I、III、IV，PDF 页序 1–5。",
+      "reviewedAt": "2026-12-16"
+    },
+    "graphics": {
+      "status": "included",
+      "items": [
+        {
+          "figureId": "fig1",
+          "kind": "paper-crop",
+          "label": "Figure 1",
+          "pdfPage": 2,
+          "sourceUrl": "https://arxiv.org/pdf/2612.09399v1#page=2",
+          "analysisId": "analysis-fig1"
+        },
+        {
+          "figureId": "table2",
+          "kind": "paper-crop",
+          "label": "Table II",
+          "pdfPage": 3,
+          "sourceUrl": "https://arxiv.org/pdf/2612.09399v1#page=3",
+          "analysisId": "analysis-table2"
+        },
+        {
+          "figureId": "table3",
+          "kind": "paper-crop",
+          "label": "Table III",
+          "pdfPage": 3,
+          "sourceUrl": "https://arxiv.org/pdf/2612.09399v1#page=3",
+          "analysisId": "analysis-table3"
+        },
+        {
+          "figureId": "fig6",
+          "kind": "paper-crop",
+          "label": "Figure 6",
+          "pdfPage": 5,
+          "sourceUrl": "https://arxiv.org/pdf/2612.09399v1#page=5",
+          "analysisId": "analysis-fig6"
+        }
+      ]
+    },
+    "rightsReview": {
+      "basis": "arXiv v1 CC BY 4.0，四张必要原图表局部注明裁剪与出处，不转载全文。",
+      "reviewedAt": "2026-12-16"
+    },
+    "visualReview": {
+      "desktop": true,
+      "mobile": true,
+      "zoom": true,
+      "reviewedAt": "2026-12-16"
+    }
+  }
 }
 ]

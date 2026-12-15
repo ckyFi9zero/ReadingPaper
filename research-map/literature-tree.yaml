@@ -2802,6 +2802,40 @@ nodes:
     basis: existing-note
     original_pdf_review_status: source-checked
   parent: pipeline-paired-graded-fog-evaluation
+- id: pipeline-eva-metric-waypoints
+  kind: pipeline
+  name: 米制几何锚定—稀疏路点—局部反馈
+  novelty_class: 2
+  confidence: provisional
+  first_work_status: not-assessed
+  description: 将 RGB-D 转成基座系三维量测，再用 VLM 一次给有序末端路点，由局部控制器反馈跟踪和中止。
+  source_papers:
+  - eva-2026
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-05
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+  parent: task-mobile-manipulation
+- id: module-eva-sparse-waypoint-feedback
+  kind: module
+  name: 多路点打包与局部中止反馈
+  novelty_class: 3
+  confidence: provisional
+  first_work_status: not-assessed
+  description: 把一轮语义规划覆盖的动作从一个扩到多个，执行异常由本地控制器中止，再送回高层。
+  source_papers:
+  - eva-2026
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-05
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+  parent: pipeline-eva-metric-waypoints
 - id: pipeline-measure-command-humanoid
   kind: pipeline
   name: 测量调用—全身命令—轨迹教师学习

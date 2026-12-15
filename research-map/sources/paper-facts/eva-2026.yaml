@@ -1,0 +1,200 @@
+version: 1
+paper: eva-2026
+scope: out-of-field
+source_basis: original-pdf-and-reading-note
+source_sha256: 0fee1385d46a731ac08a8964d945d90ab11677e981d65bb54943b924c2ac3f46
+checked_at: '2026-12-16'
+source_version: arXiv:2612.09399v1，2026-12-06 预印本
+source_url: https://arxiv.org/abs/2612.09399v1
+source_review:
+  scope: 原文 6 页；重点 §§III–IV、Fig.1/6、Tables I–III。
+tags:
+- 拓展阅读
+- RGB-D
+- VLM
+- 机器人操作
+task:
+  name: 桌面机械臂语言操作
+  input: 语言指令和 RGB-D 观测
+  output: 有序末端位姿、夹爪命令和执行状态
+  conditions: 模拟三类 LIBERO 基准与 UFACTORY 850 真机五项操作。
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-02
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+problem:
+  failure_case: 逐动作反复调用 VLM 会累积延迟；从二维图像理解任务不能直接给出具有米制尺度的可执行位姿。
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-03
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+pipeline:
+  id: pipeline-eva-metric-waypoints
+  name: 米制几何锚定—稀疏路点—局部反馈
+  description: 将 RGB-D 转成基座系三维量测，再用 VLM 一次给有序末端路点，由局部控制器反馈跟踪和中止。
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-05
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+modules:
+- id: module-eva-sparse-waypoint-feedback
+  name: 多路点打包与局部中止反馈
+  role: core-design
+  motivation: 把一轮语义规划覆盖的动作从一个扩到多个，执行异常由本地控制器中止，再送回高层。
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-05
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+challenges:
+- challenge-manipulation-interface
+novelty_assessment:
+  novelty_class: 2
+  confidence: provisional
+  reason: 归入原任务接口，不认定首创。
+limitations:
+- text: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+  evidence:
+  - paper: eva-2026
+    stage: first-pass
+    anchor: section-08
+    status: source-checked
+    basis: existing-note
+    original_pdf_review_status: source-checked
+evidence_status: source-checked
+transfer_status: unverified
+analysis:
+  updated_at: '2026-12-16'
+  previous_methods:
+    text: 逐动作反复调用 VLM 会累积延迟；从二维图像理解任务不能直接给出具有米制尺度的可执行位姿。
+    basis: note-summary
+    status: source-checked
+    evidence:
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-03
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
+  technical_reason:
+    text: 据 §I 的问题设定，反复为短动作查询 VLM 会累积等待；缺少米制几何时，图像中的意图也不直接约束执行位姿。这里是机制归纳，未将两项影响分别当作因果实验证明。
+    basis: analyst-inference
+    status: inferred
+    evidence:
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-04
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
+  insight:
+    text: 把一轮语义规划覆盖的动作从一个扩到多个，执行异常由本地控制器中止，再送回高层。
+    basis: analyst-inference
+    status: inferred
+    evidence:
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-04
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
+  contributions:
+  - id: contribution-main
+    name: 米制几何和多路点执行
+    module_ids:
+    - module-eva-sparse-waypoint-feedback
+    motivation:
+      text: 逐动作反复调用 VLM 会累积延迟；从二维图像理解任务不能直接给出具有米制尺度的可执行位姿。
+      basis: note-summary
+      status: source-checked
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-03
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    implementation:
+      text: 将 RGB-D 转成基座系三维量测，再用 VLM 一次给有序末端路点，由局部控制器反馈跟踪和中止。
+      basis: note-summary
+      status: source-checked
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-05
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    mechanism:
+      text: 把一轮语义规划覆盖的动作从一个扩到多个，执行异常由本地控制器中止，再送回高层。
+      basis: analyst-inference
+      status: inferred
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-05
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    advantage:
+      text: Fig.6(a)，固定 FoundationStereo 深度，Spatial、Goal 各 50 场：逐步→稀疏多路点成功率 69%→82%，平均调用 10.2→4.2，墙钟 338→188 秒。
+      basis: note-summary
+      status: source-checked
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-07
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+  experiments:
+  - id: experiment-execution
+    name: 固定深度的执行模式消融
+    kind: ablation
+    assessment: reported
+    contribution_ids:
+    - contribution-main
+    result:
+      text: Fig.6(a)，固定 FoundationStereo 深度，Spatial、Goal 各 50 场：逐步→稀疏多路点成功率 69%→82%，平均调用 10.2→4.2，墙钟 338→188 秒。
+      basis: note-summary
+      status: source-checked
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-07
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+    interpretation:
+      text: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+      basis: analyst-inference
+      status: inferred
+      evidence:
+      - paper: eva-2026
+        stage: first-pass
+        anchor: section-08
+        status: source-checked
+        basis: existing-note
+        original_pdf_review_status: source-checked
+  boundary:
+    text: 只支持 Fig.6(a) 的执行模式对照；不隔离米制几何贡献。Table II 的 Guava 原生预算与 EVA 标准预算不同；Table III 限共成功子集。不外推天气、导航、全身控制或新机械臂。
+    basis: note-summary
+    status: source-checked
+    evidence:
+    - paper: eva-2026
+      stage: first-pass
+      anchor: section-08
+      status: source-checked
+      basis: existing-note
+      original_pdf_review_status: source-checked
