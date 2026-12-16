@@ -31,6 +31,8 @@ ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组�
 
 ## 更新记录
 
+- **2026-12-17 · DSS 独立专题回看**：复核 [Table V 的类别与指标差异](revisits/dss-correlation-by-class-20261217.html)，附 CC BY 4.0 原表局部，区分整体相关性与稀有类 Precision；原初读与 Challenge–Insight 使用卡不变。
+
 - **2026-12-16 · EVA 拓展初读**：新增[EVA 第一遍阅读](papers/eva-2026/first-pass.html)，区分三千场配对对照、共成功子集耗时、固定深度执行消融与真机预算。新增局部反馈的多路点打包卡，不外推至天气任务。
 
 - **2026-12-16 · DSS 独立专题回看**：复核 [Table VI 的权重敏感性](revisits/dss-weight-sensitivity-20261216.html)，区分点云质量和下游分割排名，内嵌获许可的原表局部；原初读与 Challenge–Insight 使用卡不变。

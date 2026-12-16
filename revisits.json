@@ -575,6 +575,35 @@
         "reviewedAt": "2026-12-16",
         "scope": "Chromium 1440px / 390px 实际渲染、原表加载、放大、局部滚动与关闭；非真机。"
       }
+    },
+    {
+      "id": "dss-correlation-by-class-20261217",
+      "paper": "lidar-de-snow-score-2025",
+      "date": "2026-12-17",
+      "title": "DSS：整体几何质量相关性高，行人 Precision 也一样吗？",
+      "file": "revisits/dss-correlation-by-class-20261217.html",
+      "anchor": "part0",
+      "sourceScope": "IEEE Sensors Journal 作者录用稿 §IV-D、§VI-A 与 Table V（PDF 页序 8）；WADS 相关性分项，不是模型复现实验。",
+      "graphics": [
+        {
+          "figureId": "dss-correlation-by-class-20261217-table5",
+          "label": "Table V",
+          "pdfPage": 8,
+          "sourceUrl": "https://wrap.warwick.ac.uk/id/eprint/191049/1/WRAP-LiDAR-De-Snow-Score-DSS-metrics-optimised-de-noising-25.pdf#page=8",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "Warwick 作者录用稿 CC BY 4.0，仅 Table V 局部裁剪，附署名、许可及原表链接。",
+        "reviewedAt": "2026-12-17"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-17",
+        "scope": "Chromium 1440px 和 390px 已实际检查正文、表格放大和手机弹窗滚动。"
+      }
     }
   ]
 }
