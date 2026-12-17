@@ -604,6 +604,35 @@
         "reviewedAt": "2026-12-17",
         "scope": "Chromium 1440px 和 390px 已实际检查正文、表格放大和手机弹窗滚动。"
       }
+    },
+    {
+      "id": "snowremovalnet-prevalence-20261218",
+      "paper": "snowremovalnet-2026",
+      "date": "2026-12-18",
+      "title": "SnowRemovalNet：重雪帧的 Precision 更高，真的更少误删了吗？",
+      "file": "revisits/snowremovalnet-prevalence-20261218.html",
+      "anchor": "part0",
+      "sourceScope": "Sensors 期刊版 §§5.1、5.3、5.6，Table 7（PDF 18 页）、Fig.9（17 页）；三帧比例换算是阅读者推导，未复现。",
+      "graphics": [
+        {
+          "figureId": "snowremovalnet-prevalence-20261218-table7",
+          "label": "Table 7",
+          "pdfPage": 18,
+          "sourceUrl": "https://www.mdpi.com/1424-8220/26/20/6604#sensors-26-06604-t007",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "期刊版第 1 页 CC BY 4.0，仅 Table 7 局部裁剪，附署名、许可及原表链接。",
+        "reviewedAt": "2026-12-18"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-18",
+        "scope": "Chromium 1440px、390px 核对浏览、原表放大及手机弹窗横向滚动。"
+      }
     }
   ]
 }

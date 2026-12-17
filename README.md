@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-18：新增 [SnowRemovalNet 专题回看](revisits/snowremovalnet-prevalence-20261218.html)，从 Table 7 区分雪点 Precision 与环境点误删率。原初读和 Challenge–Insight 不变。
+
 一个用于整理论文阅读笔记的个人网页论文库。
 
 ReadingPaper 以论文为单位保存阅读记录，将独立的 HTML 笔记组织成可浏览、可检索的静态网站，方便回顾论文、追踪阅读进度，以及积累对研究问题、写作方式和方法实现的理解。
