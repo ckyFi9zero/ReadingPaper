@@ -633,6 +633,42 @@
         "reviewedAt": "2026-12-18",
         "scope": "Chromium 1440px、390px 核对浏览、原表放大及手机弹窗横向滚动。"
       }
+    },
+    {
+      "id": "sdor-parallel-20261219",
+      "paper": "sdor-2026",
+      "date": "2026-12-19",
+      "title": "SDOR：快 2.8 倍，来自分区还是多线程？",
+      "file": "revisits/sdor-parallel-20261219.html",
+      "anchor": "part0",
+      "sourceScope": "Scientific Reports 期刊版 PDF pp.7、10–11；Single-thread versus multi-thread performance 与 Table 5；倍数为阅读者按表换算，未复现。",
+      "graphics": [
+        {
+          "figureId": "sdor-parallel-20261219-table5",
+          "label": "Table 5",
+          "pdfPage": 11,
+          "sourceUrl": "https://www.nature.com/articles/s41598-026-38674-6.pdf#page=11",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            153,
+            47,
+            449,
+            109
+          ],
+          "renderScale": 3
+        }
+      ],
+      "rightsReview": {
+        "basis": "原文 PDF p.19 许可 CC BY-NC-ND 4.0；非商业阅读笔记仅摘录完整 Table 5 与表注，表内未改动，署名并链接原文及许可。",
+        "reviewedAt": "2026-12-19"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-19",
+        "scope": "Chromium 1440px、390px 检查原表、原尺寸放大与手机滚动关闭。"
+      }
     }
   ]
 }

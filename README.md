@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-19：新增 [SDOR 专题回看](revisits/sdor-parallel-20261219.html)，Table 5 区分固定过滤规则时的并行收益和分区本身的效果。原初读及 Challenge–Insight 保持不变。
+
 - 2026-12-18：新增 [SnowRemovalNet 专题回看](revisits/snowremovalnet-prevalence-20261218.html)，从 Table 7 区分雪点 Precision 与环境点误删率。原初读和 Challenge–Insight 不变。
 
 一个用于整理论文阅读笔记的个人网页论文库。
