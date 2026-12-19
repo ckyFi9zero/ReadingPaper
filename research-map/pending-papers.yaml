@@ -45,3 +45,8 @@ papers:
     status: pending
     registered_at: '2026-12-11'
     reason: 已核对 WADS 的 PCQA 与下游语义分割；权重变体只在当前数据与任务下比较。与既有固定检测器和点级去雪评测的证据须分开，暂不新增机制卡。
+
+  - paper: lira-merge-2026
+    status: pending
+    registered_at: "2026-12-20"
+    reason: 对照既有测试时适配卡后，LiRA-Merge 的固定源域专家基底与动态特征适配不是同一机制。Table 4 未独立拆分 BN 和系数初始化，附录 B 部分参数在评估流选取，缺模态与双模态的更新层也不同；待对齐跨论文协议和事实层，不据平均提升新增卡或声称逐点去雪成立。
