@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-21：[Beyond the Snowflakes 专题回看](revisits/beyondsnowflakes-shap-cadc-20261221.html)复核 Figure 8，将 CADC 检出结果的随机森林归因与原检测器内部权重分开；原初读及 Challenge–Insight 不变。
+
 - 2026-12-20：新增 [LiRA-Merge 领域内初读](papers/lira-merge-2026/first-pass.html)，区分双模态天气变化与完全缺模态，核对 Tables 1、4 的原表证据及雨夹雪反例；研究地图登记待整理，未新增 Challenge–Insight 使用卡。
 
 - 2026-12-19：新增 [SDOR 专题回看](revisits/sdor-parallel-20261219.html)，Table 5 区分固定过滤规则时的并行收益和分区本身的效果。原初读及 Challenge–Insight 保持不变。

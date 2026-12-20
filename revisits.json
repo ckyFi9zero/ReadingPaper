@@ -669,6 +669,35 @@
         "reviewedAt": "2026-12-19",
         "scope": "Chromium 1440px、390px 检查原表、原尺寸放大与手机滚动关闭。"
       }
+    },
+    {
+      "id": "beyondsnowflakes-shap-cadc-20261221",
+      "paper": "beyondsnowflakes-2026",
+      "date": "2026-12-21",
+      "title": "Beyond the Snowflakes：点数的 SHAP 是 0.55，能说检测器有 55% 靠点数吗？",
+      "file": "revisits/beyondsnowflakes-shap-cadc-20261221.html",
+      "anchor": "part0",
+      "sourceScope": "arXiv v1 全文，重点 §§III-D–E、IV-B–D，Figure 8（PDF 第 7 页）；区分二元元分析和原检测器，未复现。",
+      "graphics": [
+        {
+          "figureId": "beyondsnowflakes-shap-cadc-20261221-fig8",
+          "label": "Figure 8",
+          "pdfPage": 7,
+          "sourceUrl": "https://arxiv.org/pdf/2610.13891v1#page=7",
+          "kind": "paper-crop"
+        }
+      ],
+      "rightsReview": {
+        "basis": "arXiv 非独占发布许可不等于 CC 授权；必要评论性摘引仅 Figure 8 及图注局部，保留署名、定位与来源。",
+        "reviewedAt": "2026-12-21"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-21",
+        "scope": "Chromium 桌面 1440px／手机 390px：核验原图、放大、滚动与专题入口。"
+      }
     }
   ]
 }
