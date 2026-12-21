@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-22：[Snowy Scenes 专题回看](revisits/snowy-scenes-label-counts-20261222.html)用 Figure 4 与 Table III 区分标注类、图中类与评测类；补充总体 mIoU 与落雪类 IoU 不同序的对照。原初读及 Challenge–Insight 不变。
+
 - 2026-12-21：[Beyond the Snowflakes 专题回看](revisits/beyondsnowflakes-shap-cadc-20261221.html)复核 Figure 8，将 CADC 检出结果的随机森林归因与原检测器内部权重分开；原初读及 Challenge–Insight 不变。
 
 - 2026-12-20：新增 [LiRA-Merge 领域内初读](papers/lira-merge-2026/first-pass.html)，区分双模态天气变化与完全缺模态，核对 Tables 1、4 的原表证据及雨夹雪反例；研究地图登记待整理，未新增 Challenge–Insight 使用卡。

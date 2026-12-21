@@ -698,6 +698,56 @@
         "reviewedAt": "2026-12-21",
         "scope": "Chromium 桌面 1440px／手机 390px：核验原图、放大、滚动与专题入口。"
       }
+    },
+    {
+      "id": "snowy-scenes-label-counts-20261222",
+      "paper": "snowy-scenes-2026",
+      "date": "2026-12-22",
+      "title": "Snowy Scenes：总体 mIoU 最高，雪点这一类也最高吗？",
+      "file": "revisits/snowy-scenes-label-counts-20261222.html",
+      "anchor": "part0",
+      "sourceScope": "IEEE RA-L 正式版 8 页；复核 §III-F/G、§IV-A/B、Figure 4 与 Table III（PDF 页序 4、6）；未复现。",
+      "graphics": [
+        {
+          "figureId": "snowy-scenes-label-counts-20261222-fig4",
+          "label": "Figure 4",
+          "pdfPage": 4,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=4",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            303,
+            62,
+            557,
+            174
+          ],
+          "renderScale": 3
+        },
+        {
+          "figureId": "snowy-scenes-label-counts-20261222-table3",
+          "label": "Table III",
+          "pdfPage": 6,
+          "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/887e271b-574d-421a-a7a9-c262308fc329/content#page=6",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            44,
+            205,
+            550,
+            294
+          ],
+          "renderScale": 3
+        }
+      ],
+      "rightsReview": {
+        "basis": "IEEE RA-L 正式版首页 CC BY 4.0；仅引用 Figure 4、Table III 局部，保留署名、原图表身份、出处和许可，不转载全文。",
+        "reviewedAt": "2026-12-22"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-22",
+        "scope": "实际 Chromium 1440px 和 390px，核对 Figure 4、Table III 加载、原尺寸弹窗和关闭；非真机。"
+      }
     }
   ]
 }
