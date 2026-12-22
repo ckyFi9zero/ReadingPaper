@@ -748,6 +748,42 @@
         "reviewedAt": "2026-12-22",
         "scope": "实际 Chromium 1440px 和 390px，核对 Figure 4、Table III 加载、原尺寸弹窗和关闭；非真机。"
       }
+    },
+    {
+      "id": "lisnownet-map-poses-20261223",
+      "paper": "lisnownet-2022",
+      "date": "2026-12-23",
+      "title": "LiSnowNet：地图变干净，是否意味着定位更准？",
+      "file": "revisits/lisnownet-map-poses-20261223.html",
+      "anchor": "part0",
+      "sourceScope": "作者 arXiv:2211.10023v1 七页；复核 §IV、§V 与 Figure 4（页序 6），未复现实验。",
+      "graphics": [
+        {
+          "figureId": "lisnownet-map-poses-20261223-fig4",
+          "label": "Figure 4",
+          "pdfPage": 6,
+          "sourceUrl": "https://arxiv.org/pdf/2211.10023v1#page=6",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            57,
+            50,
+            550,
+            468
+          ],
+          "renderScale": 3
+        }
+      ],
+      "rightsReview": {
+        "basis": "arXiv v1 CC BY 4.0；只引用为分析四列对照所需 Figure 4 局部，保留作者、页码、出处和许可。不转载全文。",
+        "reviewedAt": "2026-12-23"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-23",
+        "scope": "实际 Chromium 1440px 与 390px：正文、Figure 4 加载、原尺寸弹窗与关闭；非手机真机。"
+      }
     }
   ]
 }
