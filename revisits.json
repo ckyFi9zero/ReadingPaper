@@ -784,6 +784,42 @@
         "reviewedAt": "2026-12-23",
         "scope": "实际 Chromium 1440px 与 390px：正文、Figure 4 加载、原尺寸弹窗与关闭；非手机真机。"
       }
+    },
+    {
+      "id": "4denoisenet-temporal-factorial-20261224",
+      "paper": "4denoisenet-2023",
+      "date": "2026-12-24",
+      "title": "4DenoiseNet：时序分支的收益，是否依赖空间邻域？",
+      "file": "revisits/4denoisenet-temporal-factorial-20261224.html",
+      "anchor": "part0",
+      "sourceScope": "arXiv:2209.07121v1 八页，§IV-A/C/D Table III 页序6；Aalto期刊电子重印PDF页序8（印刷页462）同表数值一致；未复现。",
+      "graphics": [
+        {
+          "figureId": "4denoisenet-temporal-factorial-20261224-table3",
+          "label": "Table III",
+          "pdfPage": 6,
+          "sourceUrl": "https://arxiv.org/pdf/2209.07121v1#page=6",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            60,
+            354,
+            287,
+            431
+          ],
+          "renderScale": 4
+        }
+      ],
+      "rightsReview": {
+        "basis": "arXiv非独占分发许可不是CC BY；限于支撑批评性条件差值分析所必需的单个数值表局部（无正文或其他图），注明作者、原表页及链接。不保证许可范围或转载全文。",
+        "reviewedAt": "2026-12-24"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-24",
+        "scope": "实际 Chromium 1440px 与390px，表格清晰、窄屏无全页横向溢出、原尺寸弹窗开启与关闭；非手机真机。"
+      }
     }
   ]
 }
