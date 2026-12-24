@@ -2414,5 +2414,98 @@
     }
   }
 },
-  {"slug":"lira-merge-2026","category":"in-field","name":"LiRA-Merge","title":"LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR–RADAR 3D Detection","authors":["Wooseong Jeong","Yujeong Chae","Kuk-Jin Yoon"],"venue":"arXiv v1（预印本）","year":2026,"readDate":"2026-12-20","url":"https://arxiv.org/abs/2612.21097","tags":["恶劣天气","雪","毫米波雷达","LiDAR","测试时适配","3D 目标检测"],"summary":"将源域专家差值固定，只在测试流更新组合权重；比较两路传感器都在时的恶劣天气和其中一路完全缺失，保留雨夹雪反例及整段耗时口径。","stages":{"first-pass":"first-pass.html"},"reviews":{"first-pass":{"status":"source-checked","noteStatus":"organized","checkedAt":"2026-12-20","evidence":["作者 arXiv v1 §1–5、附录 A–G；核对 Tables 1–4、7、14 的对照和条件。未复现。"]}},"readingQuality":{"version":1,"classification":{"confirmedCategory":"in-field","rationale":"在 K-RADAR 上比较晴到雨雾雪的 LiDAR–RADAR 三维检测，以及天气与缺模态复合变化，直接涉及恶劣天气三维感知鲁棒性，不是逐点去噪。","source":"PDF §4.1–4.3、Tables 1–4，PDF 第 5–6 页。","reviewedAt":"2026-12-20"},"graphics":{"status":"included","items":[{"figureId":"table-1","kind":"paper-figure-crop","label":"Table 1","pdfPage":5,"sourceUrl":"https://arxiv.org/pdf/2612.21097v1#page=5","analysisId":"analysis-table-1"},{"figureId":"table-4","kind":"paper-figure-crop","label":"Table 4","pdfPage":7,"sourceUrl":"https://arxiv.org/pdf/2612.21097v1#page=7","analysisId":"analysis-table-4"}]},"rightsReview":{"basis":"arXiv v1 是非独占存储许可，不是普遍再利用授权；文章仅为就近评论对照与反例，必要地引用两处以事实数值为主的原表片段，署名并链接原文，不转载全文或完整 PDF 页。","reviewedAt":"2026-12-20"},"visualReview":{"desktop":true,"mobile":true,"zoom":true,"reviewedAt":"2026-12-20","scope":"Chromium 桌面 1440 px、窄屏 390 px，两个原表加载、点击放大、原尺寸滚动与关闭。"}}}
+  {"slug":"lira-merge-2026","category":"in-field","name":"LiRA-Merge","title":"LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR–RADAR 3D Detection","authors":["Wooseong Jeong","Yujeong Chae","Kuk-Jin Yoon"],"venue":"arXiv v1（预印本）","year":2026,"readDate":"2026-12-20","url":"https://arxiv.org/abs/2612.21097","tags":["恶劣天气","雪","毫米波雷达","LiDAR","测试时适配","3D 目标检测"],"summary":"将源域专家差值固定，只在测试流更新组合权重；比较两路传感器都在时的恶劣天气和其中一路完全缺失，保留雨夹雪反例及整段耗时口径。","stages":{"first-pass":"first-pass.html"},"reviews":{"first-pass":{"status":"source-checked","noteStatus":"organized","checkedAt":"2026-12-20","evidence":["作者 arXiv v1 §1–5、附录 A–G；核对 Tables 1–4、7、14 的对照和条件。未复现。"]}},"readingQuality":{"version":1,"classification":{"confirmedCategory":"in-field","rationale":"在 K-RADAR 上比较晴到雨雾雪的 LiDAR–RADAR 三维检测，以及天气与缺模态复合变化，直接涉及恶劣天气三维感知鲁棒性，不是逐点去噪。","source":"PDF §4.1–4.3、Tables 1–4，PDF 第 5–6 页。","reviewedAt":"2026-12-20"},"graphics":{"status":"included","items":[{"figureId":"table-1","kind":"paper-figure-crop","label":"Table 1","pdfPage":5,"sourceUrl":"https://arxiv.org/pdf/2612.21097v1#page=5","analysisId":"analysis-table-1"},{"figureId":"table-4","kind":"paper-figure-crop","label":"Table 4","pdfPage":7,"sourceUrl":"https://arxiv.org/pdf/2612.21097v1#page=7","analysisId":"analysis-table-4"}]},"rightsReview":{"basis":"arXiv v1 是非独占存储许可，不是普遍再利用授权；文章仅为就近评论对照与反例，必要地引用两处以事实数值为主的原表片段，署名并链接原文，不转载全文或完整 PDF 页。","reviewedAt":"2026-12-20"},"visualReview":{"desktop":true,"mobile":true,"zoom":true,"reviewedAt":"2026-12-20","scope":"Chromium 桌面 1440 px、窄屏 390 px，两个原表加载、点击放大、原尺寸滚动与关闭。"}}},
+{
+ "slug": "a2cflow-2026",
+ "category": "in-field",
+ "name": "A2CFlow",
+ "title": "A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR Restoration",
+ "authors": [
+  "Peiyang Ni",
+  "Xiaorui Sun",
+  "Lu Zhang",
+  "Heng Tao Shen",
+  "Xiaofeng Zhu",
+  "Ping Hu"
+ ],
+ "venue": "IEEE RA-L（2026-12-06 接收；2027-02 刊期，核读作者录用预印本 v1）",
+ "year": 2027,
+ "readDate": "2026-12-25",
+ "url": "https://arxiv.org/abs/2612.10841v1",
+ "doi": "10.1109/LRA.2026.3762839",
+ "codeUrl": "https://github.com/bonjour-npy/A2CFlow",
+ "tags": [
+  "LiDAR",
+  "恶劣天气",
+  "雨",
+  "雾",
+  "雪",
+  "点云恢复",
+  "Rectified Flow",
+  "蒸馏"
+ ],
+ "summary": "按观测距离与无效回波缺失概率调节局部流时间，条件生成清洁距离和反射率；256 NFE 教师压缩为两步，区分恢复保真、冻结分割及真实域无对齐清洁真值。",
+ "stages": {
+  "first-pass": "first-pass.html"
+ },
+ "reviews": {
+  "first-pass": {
+   "status": "source-checked",
+   "noteStatus": "organized",
+   "checkedAt": "2026-12-25",
+   "evidence": [
+    "arXiv v1 全文 8 页、Figs.1–4、Tables I–V；PDF SHA-256 810568cd7cf8eba21f2f60966adbe96a6ce7761fdfc18e4e4d19ed255e6b1811；未复现。Crossref 确认期刊 DOI 和刊期，未取得出版排版全文。"
+   ]
+  }
+ },
+ "readingQuality": {
+  "version": 1,
+  "classification": {
+   "confirmedCategory": "in-field",
+   "rationale": "单帧 LiDAR 恶劣天气距离/反射率恢复，在模拟雨雾雪配对数据及真实 SemanticSTF 评估，直接关联机器人恶劣天气三维感知，但并非逐点雪标签。",
+   "source": "PDF §I、§III、§IV-A–D，Tables I–IV。",
+   "reviewedAt": "2026-12-25"
+  },
+  "graphics": {
+   "status": "included",
+   "items": [
+    {
+     "figureId": "table-1",
+     "kind": "paper-figure-crop",
+     "label": "Table I",
+     "pdfPage": 5,
+     "sourceUrl": "https://arxiv.org/pdf/2612.10841v1#page=5",
+     "analysisId": "analysis-table-1"
+    },
+    {
+     "figureId": "table-3",
+     "kind": "paper-figure-crop",
+     "label": "Table III",
+     "pdfPage": 6,
+     "sourceUrl": "https://arxiv.org/pdf/2612.10841v1#page=6",
+     "analysisId": "analysis-table-3"
+    },
+    {
+     "figureId": "table-4",
+     "kind": "paper-figure-crop",
+     "label": "Table IV",
+     "pdfPage": 7,
+     "sourceUrl": "https://arxiv.org/pdf/2612.10841v1#page=7",
+     "analysisId": "analysis-table-4"
+    }
+   ]
+  },
+  "rightsReview": {
+   "basis": "作者录用预印本 ©2026 IEEE、首页明确一般转载限制；arXiv 非独占分发许可非 CC。仅在相邻原创评论中摘录匹配预算、真实域评价和教师阶段消融所需三个数值表的局部，标明作者、出处、裁剪、许可状态；无整页、整篇或装饰图，无一般转载授权或法律保证。",
+   "reviewedAt": "2026-12-25"
+  },
+  "visualReview": {
+   "desktop": true,
+   "mobile": true,
+   "zoom": true,
+   "reviewedAt": "2026-12-25",
+   "scope": "实际 Chromium headless 1440px 与 390px，三原表加载、点击原尺寸、移动端横向滚动及 Esc 关闭；非真机。"
+  }
+ }
+}
 ]

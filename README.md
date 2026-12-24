@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-25：新增 [A2CFlow 领域内初读](papers/a2cflow-2026/first-pass.html)，IEEE RA-L 作者录用预印本 v1。核对 8 页与 Tables I、III、IV，明确匹配 NFE、真实域冻结分割与教师/学生保真取舍。研究地图登记待整理，未新增使用卡。
+
 - 2026-12-24：[4DenoiseNet 专题回看](revisits/4denoisenet-temporal-factorial-20261224.html)复核期刊与预印本 Table III，按固定首层卷积对比分支收益，并区分组合消融与独立因果；原初读和 Challenge–Insight 不变。
 
 - 2026-12-22：[Snowy Scenes 专题回看](revisits/snowy-scenes-label-counts-20261222.html)用 Figure 4 与 Table III 区分标注类、图中类与评测类；补充总体 mIoU 与落雪类 IoU 不同序的对照。原初读及 Challenge–Insight 不变。
