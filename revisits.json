@@ -820,6 +820,42 @@
         "reviewedAt": "2026-12-24",
         "scope": "实际 Chromium 1440px 与390px，表格清晰、窄屏无全页横向溢出、原尺寸弹窗开启与关闭；非手机真机。"
       }
+    },
+    {
+      "id": "a2cflow-classwise-20261226",
+      "paper": "a2cflow-2026",
+      "date": "2026-12-26",
+      "title": "A2CFlow：接近清洁输入的 mIoU，是否等于各类语义都恢复？",
+      "file": "revisits/a2cflow-classwise-20261226.html",
+      "anchor": "part0",
+      "sourceScope": "作者录用预印本 arXiv:2612.10841v1 全文8页（SHA-256 810568cd7cf8eba21f2f60966adbe96a6ce7761fdfc18e4e4d19ed255e6b1811），重点为 §IV-A/C、Table II (PDF页序6)。未取得期刊排版全文，未复现。",
+      "graphics": [
+        {
+          "figureId": "a2cflow-classwise-20261226-table2",
+          "label": "Table II",
+          "pdfPage": 6,
+          "sourceUrl": "https://arxiv.org/pdf/2612.10841v1#page=6",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            47,
+            54,
+            565,
+            195
+          ],
+          "renderScale": 3
+        }
+      ],
+      "rightsReview": {
+        "basis": "作者录用稿 ©2026 IEEE，arXiv非独占分发许可非CC。仅使用支撑相邻原创类别比较评论所必要的一个数值表局部，注明作者、表号、原文定位及裁剪身份；未转载论文全文或整页，不作一般转载许可保证。",
+        "reviewedAt": "2026-12-26"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-26",
+        "scope": "本地实际 Chromium 1440px 与390px视口渲染截图、原表加载、弹窗原尺寸横向滚动、Esc关闭及窄屏局部表格滚动均核验；非手机真机。"
+      }
     }
   ]
 }

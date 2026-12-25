@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-26：[A2CFlow 专题回看](revisits/a2cflow-classwise-20261226.html)核对 Table II 的同预算恢复对比和清洁输入差距，区分 18/19 恢复法领先、19/19 对 R2Flow 增益与类别宏平均的反例。原初读、两棵树及使用卡不改；A2CFlow 保留既有待整理状态，单篇评测差值不升级为独立机制。
+
 - 2026-12-25：新增 [A2CFlow 领域内初读](papers/a2cflow-2026/first-pass.html)，IEEE RA-L 作者录用预印本 v1。核对 8 页与 Tables I、III、IV，明确匹配 NFE、真实域冻结分割与教师/学生保真取舍。研究地图登记待整理，未新增使用卡。
 
 - 2026-12-24：[4DenoiseNet 专题回看](revisits/4denoisenet-temporal-factorial-20261224.html)复核期刊与预印本 Table III，按固定首层卷积对比分支收益，并区分组合消融与独立因果；原初读和 Challenge–Insight 不变。
