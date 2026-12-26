@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-27：[LiRA-Merge 专题回看](revisits/lira-merge-mrr-20261227.html)复核附录 Table 12、13，分别核对预设完整缺模态路由与已知可用模态后的在线融合收益，区分结果与因果边界。原初读及研究地图保持不变，LiRA-Merge 保留待整理状态。
+
 - 2026-12-26：[A2CFlow 专题回看](revisits/a2cflow-classwise-20261226.html)核对 Table II 的同预算恢复对比和清洁输入差距，区分 18/19 恢复法领先、19/19 对 R2Flow 增益与类别宏平均的反例。原初读、两棵树及使用卡不改；A2CFlow 保留既有待整理状态，单篇评测差值不升级为独立机制。
 
 - 2026-12-25：新增 [A2CFlow 领域内初读](papers/a2cflow-2026/first-pass.html)，IEEE RA-L 作者录用预印本 v1。核对 8 页与 Tables I、III、IV，明确匹配 NFE、真实域冻结分割与教师/学生保真取舍。研究地图登记待整理，未新增使用卡。

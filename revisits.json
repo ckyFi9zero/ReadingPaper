@@ -856,6 +856,56 @@
         "reviewedAt": "2026-12-26",
         "scope": "本地实际 Chromium 1440px 与390px视口渲染截图、原表加载、弹窗原尺寸横向滚动、Esc关闭及窄屏局部表格滚动均核验；非手机真机。"
       }
+    },
+    {
+      "id": "lira-merge-mrr-20261227",
+      "paper": "lira-merge-2026",
+      "date": "2026-12-27",
+      "title": "LiRA-Merge：知道哪个传感器缺失后，在线融合还有收益吗？",
+      "file": "revisits/lira-merge-mrr-20261227.html",
+      "anchor": "part0",
+      "sourceScope": "作者公开预印本 arXiv:2612.21097v1（作者注明 AAAI 2027 已接收），全文21页 SHA-256 f90564d114402152cf058d5a2ae586026a31494fa1d255ff29a1752cc737a9a7，重点 §3.1–3.4、附录 A/B/E.2、Table 12/13（PDF页序18/20）；没有正式会议版、未复现。",
+      "graphics": [
+        {
+          "figureId": "lira-merge-mrr-20261227-table12",
+          "label": "Table 12",
+          "pdfPage": 18,
+          "sourceUrl": "https://arxiv.org/pdf/2612.21097v1#page=18",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            50,
+            51,
+            562,
+            161
+          ],
+          "renderScale": 3.5
+        },
+        {
+          "figureId": "lira-merge-mrr-20261227-table13",
+          "label": "Table 13",
+          "pdfPage": 20,
+          "sourceUrl": "https://arxiv.org/pdf/2612.21097v1#page=20",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            50,
+            330,
+            298,
+            537
+          ],
+          "renderScale": 3.5
+        }
+      ],
+      "rightsReview": {
+        "basis": "arXiv非独占分发许可非CC BY；仅使用两张必要数值表局部以核对两种独立实验条件与相邻原创比较，注明作者、表号及原文定位；未转载全文或整页，不作一般转载许可保证。",
+        "reviewedAt": "2026-12-27"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-27",
+        "scope": "实际 Chromium 1440px 与390px 视口截图、原表图片加载、原尺寸弹窗开启及 Esc 关闭，窄屏全页无横向溢出；非真机。"
+      }
     }
   ]
 }
