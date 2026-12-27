@@ -906,6 +906,56 @@
         "reviewedAt": "2026-12-27",
         "scope": "实际 Chromium 1440px 与390px 视口截图、原表图片加载、原尺寸弹窗开启及 Esc 关闭，窄屏全页无横向溢出；非真机。"
       }
+    },
+    {
+      "id": "aurora-kitti-region-ranking-20261228",
+      "paper": "aurora-kitti-2026",
+      "date": "2026-12-28",
+      "title": "去噪与补全的排名，为什么不能只看全局 RMSE？",
+      "anchor": "part0",
+      "file": "revisits/aurora-kitti-region-ranking-20261228.html",
+      "sourceScope": "arXiv:2603.14701v2 主PDF20页，定向复核Sec.3.6 Eqs.14–19、Sec.5.1.2/5.2、Tables 3、7–8；独立计算12条zero-shot排名与三指标非支配集合；原文引用附录未取得，期刊PDF未核。",
+      "graphics": [
+        {
+          "figureId": "aurora-kitti-region-ranking-20261228-table3",
+          "label": "Table 3",
+          "pdfPage": 10,
+          "sourceUrl": "https://arxiv.org/pdf/2603.14701v2#page=10",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            50,
+            58,
+            546,
+            262
+          ],
+          "renderScale": 3.8
+        },
+        {
+          "figureId": "aurora-kitti-region-ranking-20261228-table7",
+          "label": "Table 7",
+          "pdfPage": 16,
+          "sourceUrl": "https://arxiv.org/pdf/2603.14701v2#page=16",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            50,
+            58,
+            290,
+            209
+          ],
+          "renderScale": 3.8
+        }
+      ],
+      "rightsReview": {
+        "reviewedAt": "2026-12-28",
+        "basis": "作者 arXiv v2 页 CC BY-NC-ND 4.0；仅为相邻非商业原创评论提取两张完整必要原表与表题，保留内部表格不改、作者、许可、PDF页序及原文来源，不公开全文或整页图集、不作一般转载许可保证。"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-28",
+        "scope": "Chromium实测1440px桌面、390px窄屏及两张原表原尺寸弹窗可滚动、Esc关闭；实际查看截图，页面无横向溢出，无脚本错误；非真机。"
+      }
     }
   ]
 }

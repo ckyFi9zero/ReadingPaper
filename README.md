@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-28：[AURORA-KITTI 专题回看](revisits/aurora-kitti-region-ranking-20261228.html)重核 Tables 3、7–8，比较12条zero-shot结果的全局及分区排名，并计算ERR/DCE/CPP非支配集合；同骨干重训表未报告区域指标。原初读、论文数量及 Challenge–Insight 不变。
+
 - 2026-12-27：[LiRA-Merge 专题回看](revisits/lira-merge-mrr-20261227.html)复核附录 Table 12、13，分别核对预设完整缺模态路由与已知可用模态后的在线融合收益，区分结果与因果边界。原初读及研究地图保持不变，LiRA-Merge 保留待整理状态。
 
 - 2026-12-26：[A2CFlow 专题回看](revisits/a2cflow-classwise-20261226.html)核对 Table II 的同预算恢复对比和清洁输入差距，区分 18/19 恢复法领先、19/19 对 R2Flow 增益与类别宏平均的反例。原初读、两棵树及使用卡不改；A2CFlow 保留既有待整理状态，单篇评测差值不升级为独立机制。
