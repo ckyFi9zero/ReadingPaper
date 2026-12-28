@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-29：[UC-SLAM 专题回看](revisits/uc-slam-paired-20261229.html)核对 Tables II/III 同序列有效分母、七行收益及单条差值敏感性；新增领域外 [Adaptive Arbitration 初读](papers/adaptive-arbitration-2026/first-pass.html)，IEEE RA-L 作者录用稿，核对固定专家、同 checkpoint 消融与真实部署匹配组。新论文地图登记待整理，未新增使用卡；UC-SLAM 保留原待整理状态、原初读不改。
+
 - 2026-12-28：[AURORA-KITTI 专题回看](revisits/aurora-kitti-region-ranking-20261228.html)重核 Tables 3、7–8，比较12条zero-shot结果的全局及分区排名，并计算ERR/DCE/CPP非支配集合；同骨干重训表未报告区域指标。原初读、论文数量及 Challenge–Insight 不变。
 
 - 2026-12-27：[LiRA-Merge 专题回看](revisits/lira-merge-mrr-20261227.html)复核附录 Table 12、13，分别核对预设完整缺模态路由与已知可用模态后的在线融合收益，区分结果与因果边界。原初读及研究地图保持不变，LiRA-Merge 保留待整理状态。

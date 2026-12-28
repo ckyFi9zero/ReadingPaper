@@ -956,6 +956,56 @@
         "reviewedAt": "2026-12-28",
         "scope": "Chromium实测1440px桌面、390px窄屏及两张原表原尺寸弹窗可滚动、Esc关闭；实际查看截图，页面无横向溢出，无脚本错误；非真机。"
       }
+    },
+    {
+      "id": "uc-slam-paired-20261229",
+      "paper": "uc-slam-2026",
+      "date": "2026-12-29",
+      "title": "UC-SLAM：七条公开轨迹结果，能推出十四条汇总的优势吗？",
+      "file": "revisits/uc-slam-paired-20261229.html",
+      "anchor": "part0",
+      "sourceScope": "arXiv:2612.05393v1 主PDF10页，定向复核 §IV-A/C/D、Tables II/III/IV；重算可见7行和共同有效4行及留一敏感性；未复现。SHA-256 6243e11f85c1e00465aa5446d829741c5a9e77e7768c8f10c1887a4cc8bbd92f",
+      "graphics": [
+        {
+          "figureId": "uc-slam-paired-20261229-table2",
+          "label": "Table II",
+          "pdfPage": 6,
+          "sourceUrl": "https://arxiv.org/pdf/2612.05393v1#page=6",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            48,
+            54,
+            300,
+            331
+          ],
+          "renderScale": 3.2
+        },
+        {
+          "figureId": "uc-slam-paired-20261229-table3",
+          "label": "Table III",
+          "pdfPage": 7,
+          "sourceUrl": "https://arxiv.org/pdf/2612.05393v1#page=7",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            48,
+            590,
+            564,
+            751
+          ],
+          "renderScale": 3.2
+        }
+      ],
+      "rightsReview": {
+        "reviewedAt": "2026-12-29",
+        "basis": "作者 arXiv v1 非独占存储许可，非普遍再利用许可；仅为非商业评论、核对共同有效序列集合及数值分母，提取两张必要原表局部，保留作者、表号、PDF页码和原文链接；不发布全文或整页，不作一般转载许可保证。"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-29",
+        "scope": "真实 Chromium 1440px 与390px视口截图、2原表与原尺寸滚动、Esc关闭；非真机。"
+      }
     }
   ]
 }
