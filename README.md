@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2026-12-30：新增 [TMF 领域内初读](papers/tmf-2026/first-pass.html)（ICLR 2027 作者录用稿，K-Radar 时序雷达可靠度与历史 LiDAR 补偿）及 [TriPer 拓展初读](papers/triper-2026/first-pass.html)（IEEE RA-L 作者录用稿，主动观察与持续场景记忆）。核读原文和必要图表，保留天气/协议反例、改造基线与场景静态假设；两篇地图登记待整理，不新增未验证的使用卡。3D-MMOutDet IEEE RA-L 新文目前未取得公开全文，不冒充已读。
+
 - 2026-12-29：[UC-SLAM 专题回看](revisits/uc-slam-paired-20261229.html)核对 Tables II/III 同序列有效分母、七行收益及单条差值敏感性；新增领域外 [Adaptive Arbitration 初读](papers/adaptive-arbitration-2026/first-pass.html)，IEEE RA-L 作者录用稿，核对固定专家、同 checkpoint 消融与真实部署匹配组。新论文地图登记待整理，未新增使用卡；UC-SLAM 保留原待整理状态、原初读不改。
 
 - 2026-12-28：[AURORA-KITTI 专题回看](revisits/aurora-kitti-region-ranking-20261228.html)重核 Tables 3、7–8，比较12条zero-shot结果的全局及分区排名，并计算ERR/DCE/CPP非支配集合；同骨干重训表未报告区域指标。原初读、论文数量及 Challenge–Insight 不变。

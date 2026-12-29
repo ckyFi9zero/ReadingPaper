@@ -2508,5 +2508,222 @@
   }
  }
 },
-  {"slug":"adaptive-arbitration-2026","category":"out-of-field","name":"Adaptive Arbitration","title":"Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch","authors":["Xiaoyi Hu","Guoan Liu","Wenbo Ma","Yufei Li","Li Fan"],"venue":"IEEE RA-L（作者录用稿 v1；2027-01 刊期）","year":2027,"readDate":"2026-12-29","doi":"10.1109/LRA.2026.3753871","url":"https://arxiv.org/abs/2612.16210","tags":["拓展阅读","具身智能","机器人导航","足式机器人","行为协调","强化学习","专家仲裁"],"summary":"固定跟随和避障专家，学习上下文相关控制权；同检查点推理消融区分障碍进度与完整任务成功，实机交错障碍有匹配对照。","stages":{"first-pass":"first-pass.html"},"reviews":{"first-pass":{"status":"source-checked","noteStatus":"organized","checkedAt":"2026-12-29","evidence":["核读作者 arXiv v1 8页（SHA-256 e0f7e5fe93c10bdbb8852c27a637b70fad85b64b735029906ff716059b04ce6b）；Fig.2、Tables II、III、IV、VI及§VII；未取得正式排版全文和补充视频，未复现。"]}},"readingQuality":{"version":1,"classification":{"confirmedCategory":"out-of-field","rationale":"六足机器人静态障碍走廊中的人物安全跟随与行为协调；不是恶劣天气LiDAR点云去噪、天气评测或数据集。属于移动机器人感知—导航—控制拓展。","source":"PDF §I、III、V–VII pp.1–2, 5–8","reviewedAt":"2026-12-29"},"graphics":{"status":"included","items":[{"figureId":"fig-2","kind":"paper-crop","label":"Figure 2","pdfPage":3,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=3","analysisId":"analysis-fig-2"},{"figureId":"table-2","kind":"paper-crop","label":"Table II","pdfPage":6,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=6","analysisId":"analysis-table-2"},{"figureId":"table-3","kind":"paper-crop","label":"Table III","pdfPage":7,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=7","analysisId":"analysis-table-3"},{"figureId":"table-6","kind":"paper-crop","label":"Table VI","pdfPage":8,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=8","analysisId":"analysis-table-6"}]},"rightsReview":{"basis":"作者录用稿页脚 ©2026 IEEE，个人使用许可但非普遍转载许可。仅为非商业学术评论在相邻解析中摘取必要的框架图和三张独立对照表，保留原图结构、作者、编号、页序和来源链接；不发布完整论文或整页，不作一般转载许可保证。","reviewedAt":"2026-12-29"},"visualReview":{"desktop":true,"mobile":true,"zoom":true,"reviewedAt":"2026-12-29","scope":"真实 Chromium 1440px 与390px视口截图、4原图表与原尺寸滚动、Esc关闭；非真机。"}}}
+  {"slug":"adaptive-arbitration-2026","category":"out-of-field","name":"Adaptive Arbitration","title":"Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch","authors":["Xiaoyi Hu","Guoan Liu","Wenbo Ma","Yufei Li","Li Fan"],"venue":"IEEE RA-L（作者录用稿 v1；2027-01 刊期）","year":2027,"readDate":"2026-12-29","doi":"10.1109/LRA.2026.3753871","url":"https://arxiv.org/abs/2612.16210","tags":["拓展阅读","具身智能","机器人导航","足式机器人","行为协调","强化学习","专家仲裁"],"summary":"固定跟随和避障专家，学习上下文相关控制权；同检查点推理消融区分障碍进度与完整任务成功，实机交错障碍有匹配对照。","stages":{"first-pass":"first-pass.html"},"reviews":{"first-pass":{"status":"source-checked","noteStatus":"organized","checkedAt":"2026-12-29","evidence":["核读作者 arXiv v1 8页（SHA-256 e0f7e5fe93c10bdbb8852c27a637b70fad85b64b735029906ff716059b04ce6b）；Fig.2、Tables II、III、IV、VI及§VII；未取得正式排版全文和补充视频，未复现。"]}},"readingQuality":{"version":1,"classification":{"confirmedCategory":"out-of-field","rationale":"六足机器人静态障碍走廊中的人物安全跟随与行为协调；不是恶劣天气LiDAR点云去噪、天气评测或数据集。属于移动机器人感知—导航—控制拓展。","source":"PDF §I、III、V–VII pp.1–2, 5–8","reviewedAt":"2026-12-29"},"graphics":{"status":"included","items":[{"figureId":"fig-2","kind":"paper-crop","label":"Figure 2","pdfPage":3,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=3","analysisId":"analysis-fig-2"},{"figureId":"table-2","kind":"paper-crop","label":"Table II","pdfPage":6,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=6","analysisId":"analysis-table-2"},{"figureId":"table-3","kind":"paper-crop","label":"Table III","pdfPage":7,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=7","analysisId":"analysis-table-3"},{"figureId":"table-6","kind":"paper-crop","label":"Table VI","pdfPage":8,"sourceUrl":"https://arxiv.org/pdf/2612.16210v1#page=8","analysisId":"analysis-table-6"}]},"rightsReview":{"basis":"作者录用稿页脚 ©2026 IEEE，个人使用许可但非普遍转载许可。仅为非商业学术评论在相邻解析中摘取必要的框架图和三张独立对照表，保留原图结构、作者、编号、页序和来源链接；不发布完整论文或整页，不作一般转载许可保证。","reviewedAt":"2026-12-29"},"visualReview":{"desktop":true,"mobile":true,"zoom":true,"reviewedAt":"2026-12-29","scope":"真实 Chromium 1440px 与390px视口截图、4原图表与原尺寸滚动、Esc关闭；非真机。"}}},
+  {
+    "slug": "tmf-2026",
+    "category": "in-field",
+    "name": "TMF",
+    "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+    "authors": [
+      "Weikang Gu",
+      "Hongwei Lin",
+      "Xiaolu Chen",
+      "Xun Huang",
+      "Zhihong Liu",
+      "Chenglu Wen",
+      "Cheng Wang"
+    ],
+    "venue": "ICLR 2027（作者录用稿 arXiv v1）",
+    "year": 2027,
+    "readDate": "2026-12-30",
+    "url": "https://arxiv.org/pdf/2612.41717v1",
+    "tags": [
+      "恶劣天气",
+      "雪",
+      "雨",
+      "雾",
+      "LiDAR",
+      "4D Radar",
+      "时序融合",
+      "三维目标检测"
+    ],
+    "summary": "以雷达时序可靠度过滤、雷达引导历史 LiDAR 补偿和退化感知双门控提升三维检测；K-Radar V1.0 总体 AP3D 53.5→57.8，但重雪、雨及不同评估协议的收益并不一致。",
+    "stages": {
+      "first-pass": "first-pass.html"
+    },
+    "reviews": {
+      "first-pass": {
+        "status": "source-checked",
+        "noteStatus": "organized",
+        "checkedAt": "2026-12-30",
+        "evidence": [
+          "核读 arXiv:2612.41717v1（2026-12-25，19页，含附录 A.1–A.5）。PDF 页眉标 ICLR 2027，厦大 ASC 2026-12-20 公告确认录用；未核会议正式归档版，未读代码或复现。 SHA-256 cd7b9bf0060d087e712b8c851d11bf3926413807851424458ce53b96b4eace07"
+        ]
+      }
+    },
+    "readingQuality": {
+      "version": 1,
+      "classification": {
+        "confirmedCategory": "in-field",
+        "rationale": "K-Radar 的真实雪雨雾下 LiDAR/4D Radar 三维检测及时间退化分析直接相关恶劣天气 LiDAR 感知；不是逐点去雪算法。",
+        "source": "作者 PDF https://arxiv.org/pdf/2612.41717v1；见正文原文节次及图表。",
+        "reviewedAt": "2026-12-30"
+      },
+      "graphics": {
+        "status": "included",
+        "items": [
+          {
+            "figureId": "fig-1",
+            "kind": "paper-crop",
+            "label": "Figure 1",
+            "pdfPage": 2,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=2",
+            "analysisId": "analysis-fig-1"
+          },
+          {
+            "figureId": "fig-2",
+            "kind": "paper-crop",
+            "label": "Figure 2",
+            "pdfPage": 4,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=4",
+            "analysisId": "analysis-fig-2"
+          },
+          {
+            "figureId": "table-1",
+            "kind": "paper-crop",
+            "label": "Table 1",
+            "pdfPage": 8,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=8",
+            "analysisId": "analysis-table-1"
+          },
+          {
+            "figureId": "table-2",
+            "kind": "paper-crop",
+            "label": "Table 2",
+            "pdfPage": 9,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=9",
+            "analysisId": "analysis-table-2"
+          },
+          {
+            "figureId": "table-3",
+            "kind": "paper-crop",
+            "label": "Table 3",
+            "pdfPage": 10,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=10",
+            "analysisId": "analysis-table-3"
+          },
+          {
+            "figureId": "table-4",
+            "kind": "paper-crop",
+            "label": "Table 4",
+            "pdfPage": 10,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=10",
+            "analysisId": "analysis-table-4"
+          },
+          {
+            "figureId": "table-5",
+            "kind": "paper-crop",
+            "label": "Table 5",
+            "pdfPage": 14,
+            "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=14",
+            "analysisId": "analysis-table-5"
+          }
+        ]
+      },
+      "rightsReview": {
+        "basis": "作者稿采用 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；仅引用与评论对应的局部图表，保留来源、作者及图表编号，不发布全文 PDF。",
+        "reviewedAt": "2026-12-30"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-30",
+        "scope": "Chrome headless 1440px/390px 视口实际截图与逐图打开、滚动、ESC关闭；非真机。"
+      }
+    }
+  },
+  {
+    "slug": "triper-2026",
+    "category": "out-of-field",
+    "name": "TriPer",
+    "title": "TriPer: Active Perception for Robotic Manipulation via Trifunctional and Persistent Scene Modeling",
+    "authors": [
+      "Fan Fei",
+      "Yunkai Tang",
+      "Jiahang Li",
+      "Zhirui Zhang",
+      "Jiaming Liu",
+      "Yandong Guo",
+      "Shanghang Zhang",
+      "Boxin Shi"
+    ],
+    "venue": "IEEE RA-L（作者录用稿；2027-01 刊期）",
+    "year": 2027,
+    "readDate": "2026-12-30",
+    "doi": "10.1109/LRA.2026.3761216",
+    "url": "https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/RAL26-ActiveRobotManip.pdf",
+    "tags": [
+      "拓展阅读",
+      "机器人操作",
+      "主动感知",
+      "RGB-D",
+      "空间智能",
+      "抓取",
+      "语义建图"
+    ],
+    "summary": "占用概率体素记录未知空间，高分辨率点云用于抓取，CLIP 对象语义用于语言定位。实机45次试验成功率95.6%，但静态桌面假设与检测器依赖仍限制适用范围。",
+    "stages": {
+      "first-pass": "first-pass.html"
+    },
+    "reviews": {
+      "first-pass": {
+        "status": "source-checked",
+        "noteStatus": "organized",
+        "checkedAt": "2026-12-30",
+        "evidence": [
+          "核读作者公开录用稿8页；首页脚注 accepted 2026-10-26、页眉 November 2026；IEEE Early Access 2026-12-10 DOI 10.1109/LRA.2026.3761216。未取得正式排版全文及补充视频，未复现。 SHA-256 9b6a40ea8a2f8c2d36be83480d10b9d96e9f7e1a763c8a4cf4c4fe015cf1b177"
+        ]
+      }
+    },
+    "readingQuality": {
+      "version": 1,
+      "classification": {
+        "confirmedCategory": "out-of-field",
+        "rationale": "原文 §III–IV 为 RGB-D 静态桌面目标抓取与主动观测，非恶劣天气 LiDAR 去噪；属于场景记忆/主动感知拓展。",
+        "source": "作者 PDF https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/RAL26-ActiveRobotManip.pdf；见正文原文节次及图表。",
+        "reviewedAt": "2026-12-30"
+      },
+      "graphics": {
+        "status": "included",
+        "items": [
+          {
+            "figureId": "fig-1",
+            "kind": "paper-crop",
+            "label": "Figure 1",
+            "pdfPage": 3,
+            "sourceUrl": "https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/RAL26-ActiveRobotManip.pdf#page=3",
+            "analysisId": "analysis-fig-1"
+          },
+          {
+            "figureId": "table-2",
+            "kind": "paper-crop",
+            "label": "Table II",
+            "pdfPage": 6,
+            "sourceUrl": "https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/RAL26-ActiveRobotManip.pdf#page=6",
+            "analysisId": "analysis-table-2"
+          },
+          {
+            "figureId": "table-4",
+            "kind": "paper-crop",
+            "label": "Table IV",
+            "pdfPage": 8,
+            "sourceUrl": "https://pub-e7bc7e5ed67b401a8e9e587c3dee22b6.r2.dev/publications/2026/RAL26-ActiveRobotManip.pdf#page=8",
+            "analysisId": "analysis-table-4"
+          }
+        ]
+      },
+      "rightsReview": {
+        "basis": "作者公开录用稿未见通用开放转载许可。仅为必要学术评论选取框架图和两张对照表，逐图保留原图编号、页码、作者和来源；不发布整页或完整 PDF，不声称一般转载许可。",
+        "reviewedAt": "2026-12-30"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2026-12-30",
+        "scope": "Chrome headless 1440px/390px 视口实际截图与逐图打开、滚动、ESC关闭；非真机。"
+      }
+    }
+  }
 ]
