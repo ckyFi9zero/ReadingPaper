@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2027-01-01：[TMF 专题回看](revisits/tmf-factorial-20270101.html) 固定 TRD，复核 Table 4 的 RGTC×DGPF 四格与 Table 9 成本；雨夹雪与大雪的描述性交互方向相反，不引申显著性或独立因果。今日检索未核到可获得完整原文的合格领域内新论文/实质修订，未将旧预印本冒充最新期刊版；保留论文条目、原初读及 Challenge–Insight 待整理登记。
+
 - 2026-12-30：新增 [TMF 领域内初读](papers/tmf-2026/first-pass.html)（ICLR 2027 作者录用稿，K-Radar 时序雷达可靠度与历史 LiDAR 补偿）及 [TriPer 拓展初读](papers/triper-2026/first-pass.html)（IEEE RA-L 作者录用稿，主动观察与持续场景记忆）。核读原文和必要图表，保留天气/协议反例、改造基线与场景静态假设；两篇地图登记待整理，不新增未验证的使用卡。3D-MMOutDet IEEE RA-L 新文目前未取得公开全文，不冒充已读。
 
 - 2026-12-29：[UC-SLAM 专题回看](revisits/uc-slam-paired-20261229.html)核对 Tables II/III 同序列有效分母、七行收益及单条差值敏感性；新增领域外 [Adaptive Arbitration 初读](papers/adaptive-arbitration-2026/first-pass.html)，IEEE RA-L 作者录用稿，核对固定专家、同 checkpoint 消融与真实部署匹配组。新论文地图登记待整理，未新增使用卡；UC-SLAM 保留原待整理状态、原初读不改。

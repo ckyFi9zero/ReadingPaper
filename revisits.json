@@ -1006,6 +1006,56 @@
         "reviewedAt": "2026-12-29",
         "scope": "真实 Chromium 1440px 与390px视口截图、2原表与原尺寸滚动、Esc关闭；非真机。"
       }
+    },
+    {
+      "id": "tmf-factorial-20270101",
+      "paper": "tmf-2026",
+      "date": "2027-01-01",
+      "title": "TMF：历史补偿与双门必须一起用吗？固定 TRD 的 2×2 消融",
+      "file": "revisits/tmf-factorial-20270101.html",
+      "anchor": "part0",
+      "sourceScope": "arXiv:2612.41717v1 主PDF19页，定点核读§3.1–3.5、§4、A.2/A.5、Tables 4/9；固定TRD的四格条件差值与推理成本，Table 5 仅用于区分门损失；未复现。SHA-256 cd7b9bf0060d087e712b8c851d11bf3926413807851424458ce53b96b4eace07",
+      "graphics": [
+        {
+          "figureId": "tmf-factorial-20270101-table4",
+          "label": "Table 4",
+          "pdfPage": 10,
+          "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=10",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            110,
+            235,
+            505,
+            325
+          ],
+          "renderScale": 4
+        },
+        {
+          "figureId": "tmf-factorial-20270101-table9",
+          "label": "Table 9",
+          "pdfPage": 18,
+          "sourceUrl": "https://arxiv.org/pdf/2612.41717v1#page=18",
+          "kind": "paper-crop",
+          "cropPdfPoints": [
+            122,
+            76,
+            490,
+            157
+          ],
+          "renderScale": 4
+        }
+      ],
+      "rightsReview": {
+        "reviewedAt": "2027-01-01",
+        "basis": "作者 arXiv v1 页标注 CC BY 4.0；仅提取两张必要原表与表题，保留作者、许可、PDF页码及固定原文链接，不改变表格内部内容，不公开整篇PDF。"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2027-01-01",
+        "scope": "真实 Chromium Headless Shell 1440px 桌面、390px 窄屏；实际查看截图；两原表原尺寸弹窗与横向滚动、Esc关闭，页面无横向溢出/脚本错误；非真机。"
+      }
     }
   ]
 }
