@@ -1,5 +1,7 @@
 # ReadingPaper
 
+- 2027-01-02：[Ora 热点论文初读](papers/ora-2026/first-pass.html)（arXiv v1，Amazon FAR / UC Berkeley / CMU），alphaXiv 首页精选、GitHub 约千星；核对原文63页和七张关键图表，区分真实机器人速度、里程碑与完整成功率、同协议 RL 前后及异协议参考。地图登记待整理，不新增武器卡。
+
 - 2027-01-01：[TMF 专题回看](revisits/tmf-factorial-20270101.html) 固定 TRD，复核 Table 4 的 RGTC×DGPF 四格与 Table 9 成本；雨夹雪与大雪的描述性交互方向相反，不引申显著性或独立因果。今日检索未核到可获得完整原文的合格领域内新论文/实质修订，未将旧预印本冒充最新期刊版；保留论文条目、原初读及 Challenge–Insight 待整理登记。
 
 - 2026-12-30：新增 [TMF 领域内初读](papers/tmf-2026/first-pass.html)（ICLR 2027 作者录用稿，K-Radar 时序雷达可靠度与历史 LiDAR 补偿）及 [TriPer 拓展初读](papers/triper-2026/first-pass.html)（IEEE RA-L 作者录用稿，主动观察与持续场景记忆）。核读原文和必要图表，保留天气/协议反例、改造基线与场景静态假设；两篇地图登记待整理，不新增未验证的使用卡。3D-MMOutDet IEEE RA-L 新文目前未取得公开全文，不冒充已读。

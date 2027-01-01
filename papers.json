@@ -2725,5 +2725,138 @@
         "scope": "Chrome headless 1440px/390px 视口实际截图与逐图打开、滚动、ESC关闭；非真机。"
       }
     }
+  },
+  {
+    "slug": "ora-2026",
+    "category": "out-of-field",
+    "name": "Ora",
+    "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+    "authors": [
+      "Haoru Xue",
+      "Tonghe Zhang",
+      "Douglas Chen",
+      "Wenli Xiao",
+      "Chaoyi Pan",
+      "Ziqi Pang",
+      "Toru Lin",
+      "Sumedh Sontakke",
+      "Max Fu",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Rocky Duan",
+      "Peter Chen",
+      "Max Simchowitz",
+      "Shankar Sastry",
+      "Guanya Shi"
+    ],
+    "venue": "arXiv 预印本 v1（技术报告）",
+    "year": 2026,
+    "readDate": "2027-01-02",
+    "url": "https://arxiv.org/abs/2612.49210",
+    "tags": [
+      "拓展阅读",
+      "机器人热点",
+      "机器人学习",
+      "具身智能",
+      "VLA",
+      "长时记忆",
+      "双臂操作",
+      "强化学习"
+    ],
+    "summary": "原生离散动作与文字推理共享序列，按首 token 决策、选择性缓存保留长上下文；真实 YAM 基准体现速度与任务完成之间的权衡。",
+    "stages": {
+      "first-pass": "first-pass.html"
+    },
+    "reviews": {
+      "first-pass": {
+        "status": "source-checked",
+        "noteStatus": "organized",
+        "checkedAt": "2027-01-02",
+        "evidence": [
+          "作者 arXiv 2612.49210v1 PDF 63 页（SHA-256 fd4ac45ce057a5fadf375b4c135c2cc3dbe3904d87325ba3da51d51c758cba05）；正文§1–10、Fig.1/4/7/8、Tables1/3/5及附录 A–F；未复现。"
+        ]
+      }
+    },
+    "readingQuality": {
+      "version": 1,
+      "classification": {
+        "confirmedCategory": "out-of-field",
+        "rationale": "真实双臂机器人动作生成与视觉语言长上下文推理、机器人学习，以及仿真与真机速度能力评价；非恶劣天气 LiDAR 去噪或数据评测，保留领域外拓展。",
+        "source": "https://arxiv.org/pdf/2612.49210v1 §1–5",
+        "reviewedAt": "2027-01-02"
+      },
+      "graphics": {
+        "status": "included",
+        "items": [
+          {
+            "figureId": "fig-1",
+            "kind": "paper-crop",
+            "label": "Figure 1",
+            "pdfPage": 6,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=6",
+            "analysisId": "analysis-fig-1"
+          },
+          {
+            "figureId": "fig-8",
+            "kind": "paper-crop",
+            "label": "Figure 8",
+            "pdfPage": 19,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=19",
+            "analysisId": "analysis-fig-8"
+          },
+          {
+            "figureId": "fig-7",
+            "kind": "paper-crop",
+            "label": "Figure 7",
+            "pdfPage": 14,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=14",
+            "analysisId": "analysis-fig-7"
+          },
+          {
+            "figureId": "table-1",
+            "kind": "paper-crop",
+            "label": "Table 1",
+            "pdfPage": 16,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=16",
+            "analysisId": "analysis-table-1"
+          },
+          {
+            "figureId": "fig-4",
+            "kind": "paper-crop",
+            "label": "Figure 4",
+            "pdfPage": 11,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=11",
+            "analysisId": "analysis-fig-4"
+          },
+          {
+            "figureId": "table-3",
+            "kind": "paper-crop",
+            "label": "Table 3",
+            "pdfPage": 18,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=18",
+            "analysisId": "analysis-table-3"
+          },
+          {
+            "figureId": "table-5",
+            "kind": "paper-crop",
+            "label": "Table 5",
+            "pdfPage": 46,
+            "sourceUrl": "https://arxiv.org/pdf/2612.49210v1#page=46",
+            "analysisId": "analysis-table-5"
+          }
+        ]
+      },
+      "rightsReview": {
+        "basis": "作者 arXiv HTML 明列 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；只引用与论证相邻的必要局部图表，标明作者、原图/表编号、PDF 页码、原文链接和裁剪处理，不托管完整 PDF。",
+        "reviewedAt": "2027-01-02"
+      },
+      "visualReview": {
+        "desktop": true,
+        "mobile": true,
+        "zoom": true,
+        "reviewedAt": "2027-01-02",
+        "scope": "实际 Chromium 143 1440px/390px 视口；12 节、7 张原图表加载与逐图原尺寸弹窗、手机横向滚动、Esc 关闭，页面无横向溢出和 JS 错误；非真机。"
+      }
+    }
   }
 ]
